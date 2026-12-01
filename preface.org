@@ -1094,21 +1094,22 @@ small-n nature to capital-n Nature.[fn:49]
 I contend no other creed, philosophy, religion the world over sensed,
 comprehended, and expressed cosmic truths about nature better than my
 Romantic Era principals did /through their poetry/. Compare to today's
-modernist poetry devoid of any serious nature musing. Of course many
-celebrated poets of the late-19th, 20th, and 21st century have mused
-and waxed evocative, cleverly painting lovely impressionistic
-canvases. An example is Robert Frost's /Stopping by Woods on a Snowy
-Evening/. But then his protagonist goes back indoors. Later, we'll
-compare this to Gottfried Keller's /Winternacht/'s protagonist---who
-goes home with a whole different take. Basically, the modern poet is
-hamstrung, trying to appeal to the same audience that is consuming
-hardcore nihilism in plays and novels. In such a stifling milieu no
-real poetry is possible.
+modernist poetry supposedly musing on nature. Of course many
+celebrated poets of the late-19th, 20th, and 21st century have waxed
+evocative, cleverly painting lovely impressionistic canvases. An
+example is Robert Frost's /Stopping by Woods on a Snowy Evening/. But
+then his protagonist simply moves on... Later, we'll compare this to
+Gottfried Keller's /Winternacht/'s protagonist---who goes home with a
+whole different take. **Basically, the modern poet is hamstrung,
+trying to appeal to the same audience that is consuming hardcore
+nihilism in plays and novels. I contend that in such a stifling milieu
+no real poetry is possible.**
 
 *** Modern example: Mary Oliver
 
-Consider someone raised up by modern critics as a "great poet" like
-[[https://en.wikipedia.org/wiki/Mary_Oliver][Mary Oliver]]. Let's read one of her better-known "poems"
+Consider someone raised up by modern critics as a great contemporary
+poet such as [[https://en.wikipedia.org/wiki/Mary_Oliver][Mary Oliver]]. Let's look into one of her better-known
+poems
 
 #+begin_verse
 At dawn
@@ -1157,16 +1158,29 @@ which had been rising all the while anyway,
            over everything.
 #+end_verse
 
-Indeed. What strikes us initially is the sheer gruesome ugliness of
-this depiction, presented in its Beatnik hipster layout. According to
-one contemporary analysis, we're supposed to see how Oliver refuses to
+Indeed. What strikes me immediately is the sheer gruesome ugliness of
+this depiction, presented in its devil-may-care hipster Beatnik
+layout. According to one contemporary explanation, Oliver refuses to
 judge Winston the dog for savaging the fawn. By describing the fawn's
 "flower-like head" and immediately noting that Winston returns with
 his "face like a flower" (notwithstanding stained with blood), she
-equates the beauty of the victim with the beauty of the predator. Both
-are simply fulfilling their natural roles. Indeed. Nature is
-tooth-and-nail---and we're supposed to go limp and relativistic about
-it.[fn:50] Another analysis states
+relativizes, equating the beauty and mindless innocence of both victim
+/and/ belated predator. Both are simply fulfilling their natural
+roles. Indeed. Nature is tooth-and-nail---and we're supposed to go
+limp and relativistic about it. We're supposed to take whatever
+cognitive dissonance this might create and find some synthesis. This
+of course is the exact opposite direction of any Christian
+understanding of what mercy and cruelty are. Here is /2 Peter 1:4/
+
+#+begin_verse
+Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature...
+#+end_verse
+
+I bring up Christianity not to in any way proselytize, rather as
+contrast. Modernism in all its variations shuts out any higher
+metaphysics, thus, we are forced to relativize whatever may happen,
+categorize any emotional response as reactionary. Another positive
+analysis states
 
 #+begin_quote
 ...many nature poets focus exclusively on the serene or
@@ -1182,14 +1196,15 @@ predators, decay, and hunger alongside blossoms and birdsong, arguing
 that death is simply how life transforms and continues.
 #+end_quote
 
-That last bit makes her sound positively D&G, along with my
+That last bit makes her sound positively D&G, as a proponent of my
 understanding of the decay and death half of nature. And yet... Aren't
-we skipping an ultimate truth that the human was created in the image
-of God and, thus, always meant to strive for a higher plane?
+we skipping the Christian ultimate truth that the human was created in
+the image of a beneficent God, thus, always meant to strive for this
+higher godly plane?
 
-Whether or not you're cleaving to Christianity, passages such as
-/Isaiah 11:6–9/ and  describe a peaceful era when
-predators and prey live side by side without harming one another.
+Whether or not you cleave to Christianity, passages such as /Isaiah
+11:6–9/ and describe a peaceful era when predators and prey live side
+by side without harming one another.
 
 #+begin_verse
 The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them.
@@ -1201,7 +1216,7 @@ They shall not hurt nor destroy in all my holy mountain: for the earth shall be 
 then /Isaiah 65:25/
 
 #+begin_verse
- The wolf and the lamb shall feed together, and the lion shall eat straw like the bullock... They shall not hurt nor destroy in all my holy mountain, saith the Lord.
+The wolf and the lamb shall feed together, and the lion shall eat straw like the bullock... They shall not hurt nor destroy in all my holy mountain, saith the Lord.
 #+end_verse
 
 then /Hosea 2:18/
@@ -1210,45 +1225,177 @@ then /Hosea 2:18/
 And in that day will I make a covenant for them with the beasts of the field, and with the fowls of heaven, and with the creeping things of the ground: and I will break the bow and the sword and the battle out of the earth, and will make them to lie down safely.
 #+end_verse
 
-So ironic how analysis of Oliver's overall philosophy would seem to
-put her in good steed with my Romanticism principals. Scholars say
-Mary Oliver's philosophy on the natural world centers on **radical
-attention as a form of devotion**, viewing nature not as a backdrop
+Christianity would seem to be in line with our initial, unfiltered,
+non-intellectualized reaction to savagery in nature, even promising us
+a time when this inherently abhorrent dog-eat-dog will end. Atheism,
+on the other hand, seems to demand we block, suppress our
+emotions. Modernism would insist on intellectual honesty and a
+disciplined objectivism, but we are left with coldness and alienation.
+
+I find it ironic that analysis of Oliver's overall philosophy would
+seem to put her in good stead with my Romanticism principals. Scholars
+(e.g., Franklin Foer) have said Mary Oliver's philosophy of the
+natural world centers on **radical attention as a form of
+devotion**,[fn:50] viewing nature not as separate or simply a backdrop
 for human drama, but as a sacred, interconnected reality to which
-humans belong.
+humans belong. Indeed...
 
-Influenced by Transcendentalists like Ralph Waldo Emerson and Henry
-David Thoreau, she treats observation of the physical world as a
-spiritual practice.
+One analysis mentions her adherence to Transcendentalists like Ralph
+Waldo Emerson and Henry David Thoreau, frequently citing Emerson as
+her primary literary ancestor and "imagined mentor." She is said to
+have treated observation of the physical world as a spiritual
+practice. In the spirit of fairness, let's continue with her supposed
+positives
 
-- *Attention as Prayer:* Oliver famously wrote, /"Attention is the
-  beginning of devotion."/ For her, closely watching a grasshopper, a
+- **Attention as Prayer**: Again, Oliver wrote, "Attention is the
+  beginning of devotion." For her, closely watching a grasshopper, a
   pond, or a dead fawn is an act of reverence. She believed that truly
   noticing the world pulls humans out of self-absorption and connects
-  them to something eternal.
-- *The Unsentimental Unity of Life and Death:* Like in "Beside the
+  them to something "eternal."
+- **The Unsentimental Unity of Life and Death**: Like in "Beside the
   Waterfall," Oliver rejects a sanitized view of nature. She embraces
   predators, decay, and hunger alongside blossoms and birdsong,
   arguing that death is simply how life transforms and continues.
-- *Dissolving the Ego:* Unlike Romantic poets who often use nature to
-  reflect their own moods, Oliver strives to erase the boundary
-  between the observer and the observed. Her goal is to step outside
-  human intellect and merge with the wild—to feel like an animal among
-  animals rather than a superior outsider.
-- *Joy as a Moral Duty:* Despite acknowledging nature's harshness and
-  human mortality, Oliver insists on wonder and gratitude. She views
-  the capacity to be astonished by the earth not as naivety, but as
-  the essential purpose of a human life.
-- *Body Over Pure Intellect:* She consistently favors sensory,
+- **Dissolving the Ego**: Unlike Romantic poets who supposedly
+  subjectify nature to reflect their own moods, Oliver strives to
+  erase the boundary between the observer and the observed. Her goal
+  is to step outside human intellect and merge with the wild in order
+  to feel like an animal among animals rather than a superior
+  outsider.
+- **Joy as a Moral Duty**: Despite acknowledging nature's harshness
+  and human mortality, Oliver insists on wonder and gratitude. She
+  views the capacity to be astonished by the earth not as naivety, but
+  as the essential purpose of a human life.
+- **Body Over Pure Intellect**: She consistently favors sensory,
   physical experience over abstract philosophy, famously urging
   readers to /"let the soft animal of your body love what it loves."/
 
-...if all this is true about Oliver, she might have been a real
-poet---were she born in the early nineteenth century, perhaps in a
-neighboring village to the Brontë Sisters. However, she is "modern,"
-which has condemned her to seek approval from the same audience consuming
-nihilists like playwrights Samuel Beckett and Harold Pinter, novelists
-like Norman Mailer and Vladimir Nabokov, that is to say, /impossible/.
+If all this is true about Oliver, she might have been a real poet
+... had she been born in the early nineteenth century, perhaps in a
+neighboring village to the Brontë Sisters /and exposed to some form of
+belief such as Christianity/. However, she is "modern," which, as
+stated above, condemns her to seek approval from the same audience
+consuming atheist, nihilists like playwrights Samuel Beckett and
+Harold Pinter, novelists like Norman Mailer and Vladimir Nabokov.
+
+Now, here is the critical difference between Oliver and my main
+principal Emily Brontë. The following is an excerpt from Emily when
+she is only twenty-three and a student in Brussels writing essays for
+French language practice
+
+#+begin_quote
+All creation is equally mad ... Nature is an inexplicable problem; it
+exists on a principle of destruction. Every being must be the tireless
+instrument of death to others, or itself must cease to live. Yet
+nonetheless we celebrate the day of our birth, and we praise God for
+having entered such a world.
+#+end_quote
+
+By skirting Emily's final "yet nonetheless" proviso, Oliver is
+following the atheist's One Commandment---"Thou shalt not believe."
+She avoids the entire question of higher realms or higher human
+purpose. Whether you condemn the biblical quotes above as sentimental
+mythology or not, they speak to divine purpose, thus, the higher
+place, purpose, nature of the human. Above all, the atheist rejects
+the notion of a /sanctified/ human, attempting to create a supposedly objective.
+
+Whether we were created by God, super aliens, or Darwinian evolution,
+the question of higher purpose and destiny cannot be escaped. Even
+supposedly godless Friedrich Nietzsche described the human as dangling
+over an abyss between beast on the one side and godlike Übermensch
+(Superman) on the other. He saw a fateful human bound to destiny and
+whose dangling time is limited. Here is Nietzsche from /Thus Spake
+Zarathustra/
+
+#+begin_quote
+Man is a rope stretched between the animal and the Superman--a rope
+over an abyss. A dangerous crossing, a dangerous wayfaring, a
+dangerous looking-back, a dangerous trembling and halting. What is
+great in man is that he is a bridge and not a goal: what is lovable in
+man is that he is an OVER-GOING and a DOWN-GOING. I love those that
+know not how to live except as down-goers, for they are the
+over-goers. I love the great despisers, because they are the great
+adorers, and arrows of longing for the other shore. I love those who
+do not first seek a reason beyond the stars for going down and being
+sacrifices, but sacrifice themselves to the earth, that the earth of
+the Superman may hereafter arrive. I love him who lives in order to
+know, and seeks to know in order that the Superman may hereafter
+live. Thus seeks he his own down-going. I love him who labors and
+invents, that he may build the house for the Superman, and prepare for
+him earth, animal, and plant: for thus seeks he his own down-going. I
+love him who loves his virtue: for virtue is the will to down-going,
+and an arrow of longing. I love him who reserves no share of spirit
+for himself, but wants to be wholly the spirit of his virtue: thus
+walks he as spirit over the bridge. I love him who makes his virtue
+his inclination and destiny: thus, for the sake of his virtue, he is
+willing to live on, or live no more. I love him who desires not too
+many virtues. One virtue is more of a virtue than two, because it is
+more of a knot for one's destiny to cling to. I love him whose soul is
+lavish, who wants no thanks and does not give back: for he always
+bestows, and desires not to keep for himself. I love him who is
+ashamed when the dice fall in his favor, and who then asks: "Am I a
+dishonest player?"--for he is willing to succumb. I love him who
+scatters golden words in advance of his deeds, and always does more
+than he promises: for he seeks his own down-going. I love him who
+justifies the future ones, and redeems the past ones: for he is
+willing to succumb through the present ones. I love him who chastens
+his God, because he loves his God: for he must succumb through the
+wrath of his God. I love him whose soul is deep even in the wounding,
+and may succumb through a small matter: thus goes he willingly over
+the bridge.
+#+end_quote
+
+In this passage, Zarathustra speaks of "down-goers" into and
+"over-goers" over the abyss, i.e., people who push beyond current
+human limits and sacrifice themselves toward creating the Übermensch
+rather than treating humanity as a finished goal remaining on the
+/Last Man/ or beast side of the abyss. /Thus Spake Zarathustra/ is
+Nietzsche's attempt to build a new, secular framework for human
+purpose without appealing to anything supernatural. To Nietzsche I
+would say /your mileage may vary/.
+
+And yet Oliver and all her modernist literature colleagues must
+conform and pretzel their message to the nihilist, existential
+meaninglessness take on life, be they mitigated by such logic tricks
+as Albert Camus' /Myth of Sisyphus/ (1942). In this book-length
+philosophical essay, Albert Camus insists that life has no inherent,
+cosmic meaning, thus, no God or any sort of purpose or direction. This
+situation, this condition he concludes is, to be sure, /existence as
+terminal absurdity/. And yet he advises us not to commit suicide,
+rather, to choose to live passionately in defiance of that
+meaninglessness.[fn:51]
+
+Camus flips the Greek legend of Sisyphus, condemned by the gods to
+forever push a boulder up a hill, only to see it roll back down
+again. Camus says Sisyphus's tragedy is that he knows his labor is
+futile. Yet in the quiet walk back down the mountain, he may take
+ownership his fate rather than letting the gods break him. And so
+Camus says it is surrender to make the "leap of faith" into belief in
+the supernatural. He says we live in an indifferent, silent universe,
+but then inventing comforting illusions, supernatural beliefs, or
+transcendent principles is tantamount to "intellectual suicide."
+Fazit: Anything but hard-core existential meaninglessness is "going
+intellectually soft."
+
+Whether Oliver knew or would have admitted, by avoiding Emily Brontë's
+proviso, she fell flat on her face, removing any meaning or substance
+to her oeuvre, which no amount of supportive wordplay could
+salvage. She opened the door to even more intellectual tough guys like
+Foucault who went even further "deconstructing" humanity. [[https://en.wikipedia.org/wiki/Michel_Foucault][Michel
+Foucault]] and other contemporary post-[[https://en.wikipedia.org/wiki/Structuralism][structuralist]] thinkers argued
+that the human, i.e., the autonomous, meaning-making human subject, is
+just as much a historical invention as God, and is also groundless and
+fading. To existentialists like Camus or Sartre, once God is gone, the
+individual human stands at the center of the universe as the creator
+of meaning. Foucault rejected this as false "humanism." In his 1966
+book /[[https://en.wikipedia.org/wiki/The_Order_of_Things][The Order of Things]]/, he wrote that man is an invention of
+recent date, a concept constructed by modern sciences, linguistics,
+and institutions over the centuries. He predicted that---"man would be
+erased, like a face drawn in sand at the edge of the sea." To the
+eternal question of whether there is a God or not, Foucault would have
+shot back "Is there a man asking is there a God?"
+
+
 
 
 
@@ -1260,13 +1407,13 @@ philosophies. Indeed, what do Christianity and Buddhism have in
 common? I say they both preach passivity, humility, and minimalism as
 /behavior/ strategies for coping with the swirling vortexes caused by
 social conditions created by our species' toxic domination and
-exploitation of this planet.[fn:51] Our alienation from true nature,
+exploitation of this planet.[fn:52] Our alienation from true nature,
 our "extra-naturalness"" is simply not on their radar, rather, they
 seek interpersonal harmony, while harmony with nature is considered
 irrelevant. As someone once said, /We humans turned the whole planet
 into a one-species department store---then we started looting and
 ransacking it!/ Is there any point to finding peace and love with such
-horrendously bad nature karma raging all around us?[fn:52]
+horrendously bad nature karma raging all around us?[fn:53]
 
 *** Indoor versus outdoor...
 
@@ -1288,7 +1435,7 @@ vertical gradient or differential has grown between so-called indoors
 and outdoors/. This, in turn, has brought us to see nature more as a
 /place/ separate and outside, cut off, necessarily some distance away
 from our artificial, sterile, high-tech, controlled and regulated
-modern indoor spaces[fn:53] ... which, in turn, has lead us to rate
+modern indoor spaces[fn:54] ... which, in turn, has lead us to rate
 /nature outdoors/ on continua of relative wildness and remoteness from
 our sealed-off, self-contained, humans-only environments. And so I
 ask, Who, what, **where** is that person in the image above who is
@@ -1311,7 +1458,7 @@ for being locally made from locally-sourced, hand-spun and woven
 materials such as linen and wool rather than factory-made retail
 clothing brought in from afar. The early-nineteenth century Brontëan
 West Yorkshire would have seen the majority of the villagers in
-homespun, all but a few garments not hand-tailored bespoke.[fn:54] And
+homespun, all but a few garments not hand-tailored bespoke.[fn:55] And
 of course food was entirely from local production. Hence, a person's
 daily resources were overwhelmingly local, a small bit perhaps coming
 from a nearby /market town/, while only the most exotic items (e.g., a
@@ -1325,7 +1472,7 @@ rural Yorkshire.
 Though today this consumer supply pyramid is completely flipped. By
 the late twentieth century nearly everything was coming from afar
 (far, far afar! e.g., China), while only a few personal items might
-originate from a local or even regional source.[fn:55] And so in
+originate from a local or even regional source.[fn:56] And so in
 Brontëan times (first half of the 1800s) much of the surrounding lands
 were agriculturally domesticated, a working partner, so to
 say. Contrast this with today's urban-suburban populations never in
@@ -1345,18 +1492,18 @@ city-states supported by expansive monoculture agriculture. And so
 indoor environments in ever-expanding urban centres became
 increasingly physically removed, walled off from the wild natural
 world, becoming evermore self-contained, all-encompassing,
-self-referencing, thus, /recursively derivative/.[fn:56]
+self-referencing, thus, /recursively derivative/.[fn:57]
 
 Along with this growing separation came mentalities, narratives,
 collective social-psychological "mindspaces" increasingly urban-based,
-thus, uniquely /extra-natural/.[fn:57] Being so completely indoors
+thus, uniquely /extra-natural/.[fn:58] Being so completely indoors
 meant we no longer were in direct contact with the aboriginal animist
 nature spirits all around; instead, praying to an extra-natural,
 off-world monotheistic God inside of architecturally showcase
-churches.[fn:58] Western architecture seemed to reach a fantastical
+churches.[fn:59] Western architecture seemed to reach a fantastical
 aesthetic crescendo in the Victorian nineteenth century, ironically
 with dark, dense, dramatic Neo-Gothic as one of the a leading
-styles.[fn:59] Indeed, seemingly all nineteenth century styles were some
+styles.[fn:60] Indeed, seemingly all nineteenth century styles were some
 manner of nostalgic revivalist (Greek, Gothic, Italianate,
 Elizabethan, Queen Anne, etc.), perhaps hearkening back to times more
 integrated with nature, i.e., shallower gradients between indoors and
@@ -1382,7 +1529,7 @@ well-being. In fact, /we routinely ignore our fellow canary-like
 humans/, allowing them right before our eyes to suffer and die, their
 lack of adaptation unheeded, typically condemned as weakness. And so I
 ask, What has domestic, urban, indoor living done to our brains, our
-sense of belonging to the planet, to one another?[fn:60] How can we
+sense of belonging to the planet, to one another?[fn:61] How can we
 even begin to trace back up the many rabbit hole bifurcations, the
 chain of derivatives we've taken for all these centuries down and out
 and away from direct interaction and response to actual nature?
@@ -1392,7 +1539,7 @@ conditions better for ourselves /and for us alone/. We even /tell
 ourselves/ our dominion over, abstraction away, separation from nature
 as fate, as a sort of exceptionalist, triumphalist destiny. After all,
 our population doubling in less than fifty years to eight
-billion[fn:61] says something to our intention, our ability to
+billion[fn:62] says something to our intention, our ability to
 dominate. And we have thrown every effort towards, have adapted our
 collective human psyche, our /narratives/ to this separation.
 
@@ -1421,11 +1568,11 @@ being thrown against the wall to see which one sticks! It tells me
 we're floundering, that what we are doing in the twenty-first century
 is /unsustainable/, if for no other reason than we cannot find a
 narrative set in this modernity that actually makes any sense and
-truly engages us.[fn:62]
+truly engages us.[fn:63]
 
 All doomsday spinnings aside, many of us today have grown concerned
 over the question of sustainability, concerned about our long arc of
-estrangement from nature.[fn:63] Let me repeat from above a completely
+estrangement from nature.[fn:64] Let me repeat from above a completely
 different understanding of nature, namely
 
 #+begin_quote
@@ -1448,7 +1595,7 @@ Consider how the Industrial Revolution created urban production
 landscapes vast and barren, these seemingly endless landscapes so
 completely alien and devoid of any sort of nature, spatial or
 otherwise---indeed, William Blake's "satanic mills." Here is what
-German philosopher Ludwig Klages[fn:64] of the late-1800s said
+German philosopher Ludwig Klages[fn:65] of the late-1800s said
 
 #+begin_quote
 The face of the land has become a landscape of coerced
@@ -1474,7 +1621,7 @@ extra-natural, human-exclusive structure, logistics, and activity
 ... which made peasant life---as hardscrabble as it might have
 been---in the pre-industrial rural landscape all but idyllic compared
 the grueling, grinding poverty of the soul-emptying industrial
-cityscapes.[fn:65]
+cityscapes.[fn:66]
 
 Here is an excerpt from Emily Brontë's /Shall earth no more inspire
 thee/ where Mother Nature speaks directly to the wayward human
@@ -1500,7 +1647,7 @@ the breaking point, collective mental dysphoria increasing as a total
 ecological collapse approaches.
 
 Here again Emily Brontë, her epic /The night is darkening round
-me/[fn:66]
+me/[fn:67]
 
 #+begin_verse
 The night is darkening round me,
@@ -1522,7 +1669,7 @@ I will not, cannot go.
 These lines are simultaneously the heart of my D&G, as well as my
 understanding of nature. Yes, she is outdoors "facing the elements,"
 as we say. She even refers to the wilds as "wastes" and as
-"drear."[fn:67] And yet she is transfixed, frozen to the spot---and
+"drear."[fn:68] And yet she is transfixed, frozen to the spot---and
 cannot, cannot go. Subjective terms like wastes and drear refer to the
 age-old attitudes towards nature as a terrible, grim, inescapable
 master, a sponsor of disaster and death, hardly over which to linger,
@@ -1540,7 +1687,7 @@ rambled hither and yon over the globe trying to find the ultimate
 nature-as-wilderness experience. He pitted himself against, exposed
 himself to the harshest, most unforgiving landscape he could find to
 prove his power, his worthiness as a man. I might say this was at best
-some strange sacrificial ritual to nature,[fn:68] at worst, just an
+some strange sacrificial ritual to nature,[fn:69] at worst, just an
 act, theatre, creating drama against a growing modern ennui. After
 all, if anything serious had happened to him he could have been
 airlifted out to receive modern medical care---and occasionally that
@@ -1549,11 +1696,11 @@ was the case...
 ...though not the Romantic Era poets, who lived their entire lives in
 harm's way with no timeouts, no escape, no safety net. Would Hemingway
 have done all those chest-pounding, macho-man things if there had been
-no modern world with modern medical aid just an airlift away?[fn:69]
+no modern world with modern medical aid just an airlift away?[fn:70]
 Haworth Emily lived in a time when /nothing/ was modern; hence, even
 her circumscribed West Yorkshire moorlands were
 semi-wilderness. Consider how early eighteenth-century science had no
-understanding of germs.[fn:70] Quite literally, a cut on a toe could
+understanding of germs.[fn:71] Quite literally, a cut on a toe could
 become infected, resulting in amputation, even death in those
 times. Nature for a Brontë sister was not a contest, a rite of
 passage, a show or game on a borrowed fresh-air stage. They weren't
@@ -1587,7 +1734,7 @@ house, or a swimming pool with all the water gone in the winter.
 
 There is a definition of [[https://en.wikipedia.org/wiki/Liminal_space][liminal space]] that has become popularized
 across the internet going in a slightly different direction, as well
-as a scholarly definition of /[[https://en.wikipedia.org/wiki/Liminality][liminality]]/,[fn:71] but, preliminarily,
+as a scholarly definition of /[[https://en.wikipedia.org/wiki/Liminality][liminality]]/,[fn:72] but, preliminarily,
 let's stay with the one from the above quote. One interesting
 discovery I made upon researching the phenomenon is that my preferred
 definition might be explained by how our eye-slash-visual cortex
@@ -1618,7 +1765,7 @@ even low-level alarm, which evolution treats as potential risk...
 
 ...at least this is the scientific starting point. But is a visual
 software glitch, this involuntary momentary reaction, the whole
-story?[fn:72] Here is a quote from a novel of mine. My protagonist, a
+story?[fn:73] Here is a quote from a novel of mine. My protagonist, a
 teenaged girl from Zanesville, Ohio, named Nette, is visiting her
 mother's side of the family, so many of whom are "hillbilly white
 trash"
@@ -1634,15 +1781,15 @@ The eeriness, however passive and nonthreatening, speaks, mysteriously
 beckons to Nette---in an ongoing, formative fashion. She gathers these
 strange impressions and they become a part of her life memories. Here
 I am taking the phenomenon of the "predictive processing error" and
-bringing it into a person's inner worlds.[fn:73]
+bringing it into a person's inner worlds.[fn:74]
 
 So what does it mean for mundane three-dimensional reality to take on
 a subjectively atmospheric dimension to which we form emotional
-attachments and connections?[fn:74] What is happening when I stare out my
+attachments and connections?[fn:75] What is happening when I stare out my
 window at the forest in November, when all the leaves are down and the
-forest floor is withered aster, burnt-yellow thimbleberry,[fn:75] rust
+forest floor is withered aster, burnt-yellow thimbleberry,[fn:76] rust
 brown bracken fern all fallen over ... and then feel a
-/Saudade/[fn:76], /Sehnsucht/[fn:77], or /Mono no aware/?[fn:78]
+/Saudade/[fn:77], /Sehnsucht/[fn:78], or /Mono no aware/?[fn:79]
 
 Somehow the initial eeriness, the perception glitch has become
 internalized. Let's go at bit overboard. Here are a few ways to name
@@ -1685,7 +1832,7 @@ spaces?
 
 /Numinousness/ and /numinosity/ refer to the quality or state of being
 numinous, i.e., /being in the mysterious, holy, or awe-inspiring
-presence of the sacred/.[fn:79]
+presence of the sacred/.[fn:80]
 
 + Numen: This is the Latin root noun meaning a divine power, spirit,
   or spiritual force associated with a specific place or phenomenon.
@@ -1693,7 +1840,7 @@ presence of the sacred/.[fn:79]
   philosophy to describe a numinous experience.
 
 [[https://en.wikipedia.org/wiki/Rudolf_Otto][Rudolf Otto]] described numinous using the Latin phrase /mysterium
-tremendum et fascinans/[fn:80]
+tremendum et fascinans/[fn:81]
 
 + Mysterium (Mystery): Something wholly other, incomprehensible, and
   beyond human understanding.
@@ -1763,12 +1910,12 @@ environment for generations this produces a human connected to that
 land in intimate, if not mystical ways.
 
 The concept of Blut und Boden (B&B) first came to prominence in
-nineteenth-century German /agrarian romanticism/,[fn:81] as well as
+nineteenth-century German /agrarian romanticism/,[fn:82] as well as
 the German [[https://en.wikipedia.org/wiki/V%C3%B6lkisch_movement][völkisch]] movement, primarily as a reaction to the
 Industrial Revolution and rapid urbanization, i.e., the mass migration
 of peasants desperate for labor into cities. Early proponents like
 [[https://en.wikipedia.org/wiki/Wilhelm_Heinrich_Riehl][Wilhelm Heinrich Riehl]] argued that a peasantry rooted in its ancestral
-landscape formed the true moral backbone of a nation,[fn:82]
+landscape formed the true moral backbone of a nation,[fn:83]
 contrasting it sharply with the rootless, utilitarian nature of city
 dwellers. But then the Nazi mutation came in the 1930s when B&B was
 coopted by, among others, the Nazi Minister of Agriculture Richard
@@ -1778,7 +1925,7 @@ ideology. And yet the concept of ancestral rootedness remains.
 
 The opposite of man rooted over time to a place is the concept of man
 as entirely /modular/, what the sociologist [[https://en.wikipedia.org/wiki/Zygmunt_Bauman][Zygmunt Bauman]] termed
-"[[https://en.wikipedia.org/wiki/Late_modernity][Liquid Modernity]]."[fn:83] In this framework, the modern, global,
+"[[https://en.wikipedia.org/wiki/Late_modernity][Liquid Modernity]]."[fn:84] In this framework, the modern, global,
 high-tech, industrialized world treats individuals as
 "anywheres"—--frictionless, highly adaptable economic actors who can
 be dropped into any corporate office or high-rise apartment the world
@@ -1806,23 +1953,23 @@ York City...
 Connection to place would figure strongly in D&G; however, in the
 modern world, place has become abstracted from, lifted away from
 nature, the people therein supposedly made place-independent, hence,
-"hot-swappable."[fn:84] As we'll explore, a /modern/
+"hot-swappable."[fn:85] As we'll explore, a /modern/
 twenty-first-century city is all but a space station compared to human
 habitat in the past. If D&G integrates the human with vast, ancient,
 untamed nature---storms, mountains, dense woods at night, /decay and
-death/, then place must be preserved.[fn:85] However, a modern
+death/, then place must be preserved.[fn:86] However, a modern
 cityscape of steel, glass, and asphalt is light-blasted and
 exclusively human-controlled. I contend that without the organic, the
 eeriness, the /otherness/ of the natural world, there can be no real
 D&G; instead, just forced derivative. But let's get hold of a
-definition of gothic.[fn:86]
+definition of gothic.[fn:87]
 
 ** Death beyond malfunction
 
 With Nature as countless cycles of birth, growth, deterioration, and
 death going on all around us, the last two components, deterioration
 and death, should be understood beyond our mechanistic, reductionist
-modern take of just /physical malfunction/.[fn:87] We must consider
+modern take of just /physical malfunction/.[fn:88] We must consider
 Death capitalised.
 
 Back in the day, Death was a hard and fast boundary---but no longer
@@ -1847,7 +1994,7 @@ Death the hinge to Life
 
 For the meantime, however, death still remains an undeniable
 certainty. Death comes as it always has---from old age deterioration,
-fatal accident, or deadly physical aggression or predation.[fn:88] But
+fatal accident, or deadly physical aggression or predation.[fn:89] But
 a completely different attitude arises when modern healthcare's
 labyrinth of diagnoses, drugs, procedures, surgeries, /interventions/
 routinely thwart what was once all but a certain, if not swift
@@ -1864,7 +2011,7 @@ The days of our years are threescore years and ten; and if by reason of strength
 This is surely the old-fashioned take on death and its finalistic,
 absolute inevitability so resounding as to constantly shake and echo
 back into life. Death as life's backstop, container, timer,
-revelator,[fn:89] combinator, shaper, /reaper/.[fn:90] And so I say,
+revelator,[fn:90] combinator, shaper, /reaper/.[fn:91] And so I say,
 as Death is interrupted, so are the greater human cycles of emotion
 and spirituality interrupted ... meaning if Death is also adjustable,
 as Emily Dickinson said it /wasn't/, then we are slashing blindly at
@@ -1884,12 +2031,12 @@ confused, disrupted the wallop of tragedy, weakened the overall
 doominess of doom by redefining life as just so much carbon-based
 machine circuitry, a mechanism that is to be better and better
 repaired, maintained, improved against natural entropic
-wear-and-tear---until we are literally immortal.[fn:91]
+wear-and-tear---until we are literally immortal.[fn:92]
 
 Allow me to relate a modern story touching on our new attitude
 vis-à-vis Death. My father, who has since passed away, lost his
 /third/ wife to lung cancer, inevitably caused by decades of
-smoking.[fn:92] But instead of accepting this, he became angry and
+smoking.[fn:93] But instead of accepting this, he became angry and
 accused her doctors of malpractice, threatening lawsuits. Nothing came
 of this, but I wondered why such an irrational outburst from a
 college-educated man?  I eventually theorised that from all the buzz
@@ -1913,12 +2060,12 @@ forthcoming for his wife. But as you may anticipate, I contend life is
 truly life only with Death---Death absolute and not easily pushed
 back, not manipulated, and of course not obviated.
 
-A sickly Anne Brontë[fn:93] on her final dying trip to Scarborough in
+A sickly Anne Brontë[fn:94] on her final dying trip to Scarborough in
 1849 made a stop in York where she insisted on seeing the York
 Minster. Upon gazing up at the great cathedral she said, "If finite
 power can do this..."  But then she was overcome with emotion and fell
 silent. /Dying Anne was in a deep and personal death mindset of utter
-and complete equanimity, humility, and reverence./[fn:94]
+and complete equanimity, humility, and reverence./[fn:95]
 
 #+begin_export html
 <a href="https://www.bronteadventures.co.uk/haworth-church-history/" target="_blank"><img src="./images/HaworthCemetery2.png" width="800" alt="Haworth Churchyard"></a>
@@ -1938,7 +2085,7 @@ wife's death. How utterly sad.
 Allow me to insert a passage from a letter Emily Dickinson wrote to
 her friend Abiah Root in 1846 when she was only sixteen years of
 age. She describes a visit to Boston and the first true American
-cemetery (as opposed to graveyard), Mount Auburn.[fn:95]
+cemetery (as opposed to graveyard), Mount Auburn.[fn:96]
 
 #+begin_quote
 Have you ever been to Mount Auburn? If not, you can form but slight
@@ -2024,21 +2171,21 @@ their logarithms by such a connection---they are---reduced to familiar
 terms.
 #+end_quote
 
-This is an oft-cited quote from[fn:96] the German nobleman George
+This is an oft-cited quote from[fn:97] the German nobleman George
 Philipp Friedrich /Freiherr/ (Baron) von Hardenberg (1772---1801), pen
 name *[[https://en.wikipedia.org/wiki/Novalis][Novalis]]*, who is considered by some to be the original muse of
 the German Romantic Movement ... paralleling similar ideals and
-sentiments in Britain,[fn:97] which quickly spread throughout the
+sentiments in Britain,[fn:98] which quickly spread throughout the
 English-speaking diaspora and the West in general. Specifically, his
-prose-poem cycle /Hymns to the Night/ [fn:98] electrified people
+prose-poem cycle /Hymns to the Night/ [fn:99] electrified people
 around him, initially a gathering of German salon intellectuals in
-Jena, Thuringia, Germany.[fn:99] These thinkers rallied around
+Jena, Thuringia, Germany.[fn:100] These thinkers rallied around
 Novalis, whom they adopted as a sort of naïf mascot, spring-boarding
 from /HttN/ and Novalis' /poetising/, another term he used for the
 romanticising of life. Indeed, what came to be known as Jena
-Romanticism[fn:100] spread to eager circles and fertile grounds
+Romanticism[fn:101] spread to eager circles and fertile grounds
 throughout the West. They raised Novalis' idealisations of
-/Poesie/ [fn:101] as an all-embracing paradigm to counter the cold,
+/Poesie/ [fn:102] as an all-embracing paradigm to counter the cold,
 dehumanising, thus /desensitising/ implications of Enlightenment Age
 rationalism and determinism, as well as the stultifying formalisms, as
 well as triumphalist imperialism of Classicism. Novalis sounded the
@@ -2063,7 +2210,7 @@ Alas, but here is where I become quite the iconoclast, primarily by
 insisting /academe has Romanticism wrong!/ Even Novalis' supporters,
 his Jena contemporaries, yes, even Novalis himself seemed to lose the
 thread and march about spouting dessicated
-intellectualisations.[fn:102] /I posit that Novalis with his
+intellectualisations.[fn:103] /I posit that Novalis with his
 foundational HttN took off like a sleepwalker towards the Dark
 Muse/. However, Romanticism, as subsequently cooked up by "experts"
 during and after, became a bloated, overanalysed, theory-bound,
@@ -2071,7 +2218,7 @@ cart-before-the-horse disaster. Or I will simply say, German
 Romanticism began true but veered off into the ditch---all while
 Wordsworthian English Romanticism never really emphasised D&G with
 much intention in the first place---with the possible exception of
-Coleridge's gothic borrowings from the eighteenth century.[fn:103]
+Coleridge's gothic borrowings from the eighteenth century.[fn:104]
 
 I contend my principal poets were like a great river broken into
 multiple braided channels across a broad landscape with little
@@ -2108,9 +2255,9 @@ What delight, what pleasure offers /thy/ life, to outweigh the transports of Dea
 #+end_verse
 
 It my opinion /HttN/ is one of the densest, purest, most direct
-attesting to the Dark Muse ever.[fn:104] As the legend tells, his
+attesting to the Dark Muse ever.[fn:105] As the legend tells, his
 inspiration came from being grief-stricken at the death of his
-fifteen-year-old fiancée Sophie von Kühn,[fn:105] to whose grave he
+fifteen-year-old fiancée Sophie von Kühn,[fn:106] to whose grave he
 made a pilgrimage for one hundred nights. The Jena Set writer Ludwig
 Tieck described the teenage Sophie
 
@@ -2126,7 +2273,7 @@ an actual reality.
 #+end_quote
 
 Indeed, Sophie was the mascot of the mascot, an angelic being of
-singular feminine mystique inspiring great feelings and words.[fn:106]
+singular feminine mystique inspiring great feelings and words.[fn:107]
 And it was her death that threw Novalis into a state of mind which, in
 turn, proved to be the catalyst for so many others. But as I must
 insist, /HttN/ was not just the gymnastics of flipping the sacred to
@@ -2141,7 +2288,7 @@ of Novalis' contemporaries and nearly all of his researchers did not
 
 ** John Keats' sense of Beauty
 
-[[https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge][Samuel Taylor Coleridge]][fn:107] is generally accepted as the leading
+[[https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge][Samuel Taylor Coleridge]][fn:108] is generally accepted as the leading
 intellectualizer of early British Romanticism, its inception roughly
 parallel to the Jena Romantic liftoff. Following is a Coleridge quote
 as good as any
@@ -2184,8 +2331,8 @@ consideration.
 
 Keats repudiates the knee-jerk tendency of having hard and fast ideas
 battle it out for supremacy. Intellectualizations, great and lengthy,
-especially of the "Penetralium[fn:108] of mystery," are just so much
-verisimilar[fn:109] ramblings to him. Indeed, to /not/ immediately
+especially of the "Penetralium[fn:109] of mystery," are just so much
+verisimilar[fn:110] ramblings to him. Indeed, to /not/ immediately
 intellectualize, but to hold oneself in that maddeningly
 counter-intuitive suspended state of unresolved---just to see where it
 might lead---is Keats' great insight. Feelings and impressions and
@@ -2197,7 +2344,7 @@ towards deeper insights and understanding. And so the poet must fly
 beyond the neat and tidy piles of logical-seeming words to reach a
 higher place. Keats shoots down any and all academic intellectualisms
 with his simple ode to Beauty. Here is the famed beginning of his
-"poetic romance" /Endymion/[fn:110]
+"poetic romance" /Endymion/[fn:111]
 
 #+begin_verse
 A thing of beauty is a joy for ever:
@@ -2243,7 +2390,7 @@ it had better not come at all**.
 #+end_quote
 
 ...and then Fanny says, /I still don't know how to work out a poem./
-To which Keats says[fn:111]
+To which Keats says[fn:112]
 
 #+begin_quote
 A poem needs understanding through the senses. The point of diving
@@ -2257,7 +2404,7 @@ And thus I would posit he did not see Romanticism as something needs
 bundling and explaining and stuck with labels and herded into
 categories. The point of hearing birdsong is not to think about male
 birds warding off other males whilst trying to appeal to females, but
-to luxuriate in the wonderful chorus of nature.[fn:112] Time and time
+to luxuriate in the wonderful chorus of nature.[fn:113] Time and time
 again I listen to or read a description of Romanticism and come away
 feeling how the scholar understood nothing qualitatively, rather, is
 simply stringing disparate bits and bobs together towards some
@@ -2269,7 +2416,7 @@ woods where they might be beyond tedium.
 
 ** Thriving versus surviving; top dog versus underdog
 
-In his book /The Genius of Instinct/ [fn:113] author and psychologist
+In his book /The Genius of Instinct/ [fn:114] author and psychologist
 Hendrie Weisinger insists we are hard-wired by nature to seek out the
 best conditions in order to /thrive/, that any life other than one of
 maximal thriving is time and energy wasted. He uses the example of
@@ -2286,7 +2433,7 @@ a whole, and what are the real long-term consequences of this cheat?
 
 Perhaps bats doing marginally better is not too much of an imbalance
 vis-à-vis the rest of their competitors and surrounding
-environment.[fn:114] But what happens when a species keeps on
+environment.[fn:115] But what happens when a species keeps on
 "thriving" more and more, increasing its success statistics, stepping
 over, beyond any of the natural restrictions that /total/ integration
 and harmony with nature would have required? /Aren't we humans Exhibit
@@ -2370,7 +2517,7 @@ Emily Brontë died of anorexia-induced malnutrition, contaminated
 water, tuberculosis---pick one, two, or all three---five months after
 her thirtieth birthday. She only saw the greater world outside of her
 tiny Haworth village and its surrounding hills for less than two
-years.[fn:115] And I must strongly reiterate, hers was a world
+years.[fn:116] And I must strongly reiterate, hers was a world
 containing nothing modern as we know it, e.g., a simple cut could lead
 to an infection requiring amputation, or even worse.
 
@@ -2383,7 +2530,7 @@ observations just as tainted, just as removed and relativistic as ours
 today? I say no. If someone homesteads the remote Canadian bush, they
 did so voluntarily. This means they're not living real life, i.e.,
 reactive, rather, they are pursuing a lifestyle, i.e.,
-proactive.[fn:116]
+proactive.[fn:117]
 
 Clearly our modern, quasi-Earth astronaut perch of high-tech
 materialism is many orders of magnitude greater than hers, such that
@@ -2406,7 +2553,7 @@ And yet I'm often confronted with modern scoffers who must believe
 Romantic Era poets only knew nature from picnics held at country
 estates where dandies and their pampered ladies were attended by
 servants, as seen, e.g., in Hollywood film versions of Jane
-Austen[fn:117]
+Austen[fn:118]
 
 #+begin_export html
 <img src="./images/EmmaPicnic2.png" width="770" alt="Emma picnic">
@@ -2439,7 +2586,7 @@ Hemingway and Jack London exploit fright memes in describing distant,
 exotic, hostile places like the Yukon and Africa ... indeed, virtually
 identical to science fiction stories of strange, hostile, dangerous,
 alien planets conquered by brave, stalwart astronauts. But where does
-that get us?[fn:118]
+that get us?[fn:119]
 
 And so I insist my poets of the so-called Romantic Era were not
 pampered dandies with their fine ladies strolling for a few bored
@@ -2470,7 +2617,7 @@ Novalis and his /HttN/, I can't help but believe these English
 Graveyarders were more sleepwalkers than any sort of intentional
 movement leaders. My Exhibit A of Graveyard is Edward Young's
 epic-length /[[https://www.gutenberg.org/files/33156/33156-h/33156-h.htm][The Complaint: or, Night-Thoughts on Life, Death, &
-Immortality]]/ (or simply /Night-Thoughts/, ca. 1742-1745).[fn:119]
+Immortality]]/ (or simply /Night-Thoughts/, ca. 1742-1745).[fn:120]
 Bursting with a grandiosity best provided by poetry, Young
 relentlessly spins out darkness and doom. To be sure, he is D&G with a
 shudder, full of fright memes meant to weigh down and ultimately
@@ -2518,7 +2665,7 @@ I just hate it when dreams infest my grave, don't you? Of course every
 student of the Dark Muse, of D&G should read Young's
 /Night-thoughts/. But as I say, this over-the-top doom hyperbole will
 eventually deliver even the most indulgent reader to incredulity. Dare
-I say at some point it becomes farce.[fn:120]
+I say at some point it becomes farce.[fn:121]
 
 Though Graveyard had a more contemplative, measured side. For example,
 Thomas Gray's /[[https://www.poetryfoundation.org/poems/44299/elegy-written-in-a-country-churchyard][Elegy Written in a Country Churchyard]]/ (1751) treats
@@ -2544,18 +2691,18 @@ Whence this proto-D&G? Was there a distinct D&G breakout before? Or
 has D&G always been in the air? I would simply say Graveyard arrived
 unexpectedly, a natural, organic upwelling---notwithstanding its heavy
 and oppressive. Which begs my central question, How does D&G rise to
-cultural and intellectual prominence?[fn:121] To be sure, many of that
+cultural and intellectual prominence?[fn:122] To be sure, many of that
 era condemned gothic and Graveyard as unworthy subculture. But
 eventually came refinement, which I might call the /Night
 School/. Though intervening was the /gothic novel/, which we must now
-investigate.[fn:122]
+investigate.[fn:123]
 
 *** Enter the /gothic novel/
 
 Prose versus poetry. In the past, poetry was seen by members of polite
 society as the higher, the acceptable form of literature. For example,
 Germany has long been referred to as the land of /poets/ and
-thinkers.[fn:123] Prose in the form of the novel,[fn:124] on the other
+thinkers.[fn:124] Prose in the form of the novel,[fn:125] on the other
 hand, was looked down on, seen as too revealing invasive personal,
 i.e., it would be improper, unseemly, distasteful to expose even an
 imaginary person's life details in such an open and revealing
@@ -2572,16 +2719,16 @@ novel bumped along into post-Medieval Age as a tolerated, sometimes
 useful corruption of writing, a regrettable parallel to poetry,
 consumed mainly, as it was said, by arriviste, vulgarian middle-class
 women. But as the middle class grew in power and numbers, the novel
-came to the fore, especially in the eighteenth century.[fn:125]
+came to the fore, especially in the eighteenth century.[fn:126]
 
 Modern academe considers the novel /The Castle of Otranto, A Gothic
 Story/, appearing in its first edition in 1764, to be the official
-start of British /gothic/ literature.[fn:126] Written by the excentric,
+start of British /gothic/ literature.[fn:127] Written by the excentric,
 iconoclastic English nobleman Horace Walpole (1717 – 1797), /Otranto/
 is a fantastical melodrama set in sixteenth-century Naples offering
 the slumming, darkly-inclined readers of the day a big dose of
 darkness, doom, and woe.  Walpole's penchant for medievalism rode a
-long-simmering nostalgic idealization of the Medieval Age.[fn:127]
+long-simmering nostalgic idealization of the Medieval Age.[fn:128]
 While the adjective /gothic/ referred to medieval Gothic architecture,
 this is ironic since the label Gothic had previously been used
 pejoratively in the Renaissance alluding to the destructive barbarian
@@ -2592,7 +2739,7 @@ the negative connotations of the word. He turned /gothic/ from a
 simple architectural insult into a celebrated shorthand for
 pleasurable terror, mystery, and sublime darkness. Nonetheless, gothic
 /horror/ was an instant hit, and other writers and influencers quickly
-joined in creating a full-on gothic literature movement.[fn:128]
+joined in creating a full-on gothic literature movement.[fn:129]
 
 #+begin_export html
 <a href="https://en.wikipedia.org/wiki/Gothic_fiction#/media/File:The_Bride_of_Lammermoor_-_Wolf's_Crag.jpg" target="_blank"><img src="./images/BrideOfLammermoorWolfsCrag.jpg" width="740" alt="Wolf's Crag"></a>
@@ -2611,7 +2758,7 @@ thread, and any dim green and blue hues of vegetation and sea are
 wholly irrelevant. The scene evokes danger, dysphoria, as if surely
 something horrific is just waiting to transpire. But again how, why?
 Why did such darkness emerge and what was (and still is) the appeal?
-Hitchcock tautologies aside,[fn:129] modern academe has offered
+Hitchcock tautologies aside,[fn:130] modern academe has offered
 theories about the socio-political-psychological landscape of the
 times, and yet these experts only sound supercilious and patronising
 from their modern triumphalist perches, as if they are searching for a
@@ -2625,7 +2772,7 @@ inner human experience---at least to the Western world of those times.
 
 The popularity of the gothic novel continued throughout the nineteenth
 and into the twentieth century, although shifting to the romance
-genre---after the term romance had evolved to mean love.[fn:130] Next,
+genre---after the term romance had evolved to mean love.[fn:131] Next,
 we'll explore Gothic as it entered the nineteenth century, then the
 twentieth.
 
@@ -2744,7 +2891,7 @@ publication and subsequent fame, gothic prose had largely shaken off
 its lightweight and déclassé image. Class and taste were no longer the
 problem, rather, expression and depiction. But as I insist, prose
 attempting D&G cannot help but miss the subtleties and power of
-poetry.[fn:131]
+poetry.[fn:132]
 
 **** The gothic river spreads and widens
 
@@ -2851,7 +2998,7 @@ Muse, all darkly inspired must read Barbauld's masterpiece. Therein
 lies an exposition of natural darkness, placing it far above the
 reproach of gothic horror detractors. Though /ASEM/ was as far as I
 can tell a singleton, a unicorn whose influence seemed to lay dormant
-for decades.[fn:132] One Barbauld biographer mentioned a trend of that
+for decades.[fn:133] One Barbauld biographer mentioned a trend of that
 time of ladies studying astronomy. But obviously Barbauld is waxing
 D&G, not just dabbling with celestial bodies. Perusing her other
 poems, yes, she often dwells on nature, sometimes in a dusky way, but
@@ -2919,7 +3066,7 @@ Simpler, more measured was Anne's poetry than her sister's. And she
 includes the grave by eulogising either of her older sisters Maria or
 Elizabeth, or her mother, but again, sans drama. And this calmer, more
 introspective Dark kept quietly maturing throughout the nineteenth
-century.[fn:133]
+century.[fn:134]
 
 But let us not forget the many poems devoted to the moon. Here is Anne
 Brontë's /Fluctuations/
@@ -3097,7 +3244,7 @@ probably assume they are a party and require a single table. This is a
 good analogy to what has happened to my D&G principal poets at the
 hands of so-called scholars over the past two hundred years. I
 certainly have a lot to say about what has come to be known as
-/Romanticism/,[fn:134] as it is the catch-all term meant to make my
+/Romanticism/,[fn:135] as it is the catch-all term meant to make my
 principals sit at the same table and seem good company.
 
 By now the reader knows I want my principals to have come by their
@@ -3106,7 +3253,7 @@ sublime poetry "as naturally as leaves come to a tree," as the film
 visionary. Yes, they might have had much in common, obviously a time
 line, but I cannot abide reducing them to puppets dangling on strings
 connected, owing to proto-this or precursor-that on some scholar's
-assembly line.[fn:135] Of course my principals were of their times,
+assembly line.[fn:136] Of course my principals were of their times,
 and yet outliers, outsiders, unicorns, not meant to be lumped together
 or lined up on a labelled shelf. Worse, I also insist their actual
 lives give little solid insight into their craft or gifts. And yet we
@@ -3117,7 +3264,7 @@ hold, control, own, to /jail/ my greats, this cage they call
 squash it.
 
 Concocting "influences" is bread-and-butter Romantic Era
-academics. One hot mess is the [[https://www.bbc.co.uk/programmes/b0144q90/episodes/guide][BBC's series on Romanticism]][fn:136]
+academics. One hot mess is the [[https://www.bbc.co.uk/programmes/b0144q90/episodes/guide][BBC's series on Romanticism]][fn:137]
 hosted by English historian Peter Ackroyd. Next, the severe,
 left-brained Bertrand Russell in his /The History of Western
 Philosophy/ mangles away at Romanticism in a pedantic way. These are
@@ -3127,7 +3274,7 @@ deep important erudite.
 *** Feelings, emotions, innocence, nature ... anything else?
 
 So many of these ivory tower Romanticism slogs begin with this set of
-axiomatic equations[fn:137]
+axiomatic equations[fn:138]
 
 \begin{align*}
 \large{\text{Romanticism}} &= \large{\text{feelings}}, \\
@@ -3144,20 +3291,20 @@ urban-centric classicism ... basically, anything established and
 coming before. Like hallucinating AI chatbots, the Romanticism scholar
 twists and tangles cords and wires, connecting up Descartes, Rousseau,
 the American and French Revolutions, Defoe, Spinoza, Bacon, Hobbs,
-Shakespeare,[fn:138] ... Buddha, Jesus, Merlin, the Pope ... to
+Shakespeare,[fn:139] ... Buddha, Jesus, Merlin, the Pope ... to
 form massive graphs of vertices and edges spanning the near and
 distant past---the denser, the more far-fetched, the better. And yet
 this literary DNA matching is mostly happening long after the fact in
 a modern setting. That alone... So often my beloved visionary
 principals are anachronistically tagged proto-Beat, archetypal-hippie,
 back-to-nature, right-brain contrarian iconoclasts just doing their
-anti-Establishment thing.[fn:139]
+anti-Establishment thing.[fn:140]
 
-And there is the famous Oxford professor Isaiah Berlin[fn:140] who
+And there is the famous Oxford professor Isaiah Berlin[fn:141] who
 described Romanticism in an oft-sited set of lectures as
 
 + a new and restless spirit, seeking /violently/ to burst through old
-  and cramping forms,[fn:141]
+  and cramping forms,[fn:142]
 + a /nervous/ preoccupation with perpetually changing inner states of
   consciousness,
 + a longing for the unbounded and the indefinable, for perpetual
@@ -3225,9 +3372,9 @@ Polidori in the summer of 1816. If you have ever been around creative
 people who are throwing around ideas, you'll know how wild and
 unpredictable it can be. Indeed, one would think there could be no
 better setup for D&G than an unnaturally (volcanic eruption-induced)
-cold, wet, and dark summer in a villa on Lake Geneva.[fn:142] Out of
+cold, wet, and dark summer in a villa on Lake Geneva.[fn:143] Out of
 that summer's endeavour came /[[https://en.wikipedia.org/wiki/Frankenstein][Frankenstein; or, The Modern Prometheus]]/
-written by Mary Shelley,[fn:143] /[[https://en.wikipedia.org/wiki/The_Vampyre][The Vampyre; A Tale]]/ written by John
+written by Mary Shelley,[fn:144] /[[https://en.wikipedia.org/wiki/The_Vampyre][The Vampyre; A Tale]]/ written by John
 Polidori, and Byron's much shorter poem /[[https://en.wikipedia.org/wiki/Darkness_(poem)][Darkness]]/. But again, this is
 the literary version of quantum virtual particles coming into
 existence out of nowhere, with no real rhyme or reason to rearrange
@@ -3359,7 +3506,7 @@ Death. After wading through so much of their "scholarship," I can only
 conclude academic Romanticism misses the mark spectacularly.
 
 Academe's favourite Romanticism nature boy is of course William
-Wordsworth, whom so many call Romanticism's godfather[fn:144]---but
+Wordsworth, whom so many call Romanticism's godfather[fn:145]---but
 then routinely pan as a sappy sentimentalist. Scholars are creatures
 of their times too, beholden unto this modern age and its shallow
 urban-bound nihilist-tainted public audiences. Thus, they cannot help
@@ -3493,7 +3640,7 @@ Bukowski's /The Fiend/... All in the badly misplaced spirit of
 And so back to nature, modern academe sees the natural world as never
 more than a /theme/, a /leitmotif/, thus, a piece of the very
 oxymoron-ish "creative machinery"---bereft of any clue as to what
-Nature capitalised means.[fn:145] Indeed, Nature a /reaction medium/,
+Nature capitalised means.[fn:146] Indeed, Nature a /reaction medium/,
 conducive to feelings and innocence, inviting re-sensitisation is
 entirely missed...
 
@@ -3583,7 +3730,7 @@ paganisms before Roman occupation ... orthogonal as well to
 Elizabethan [[https://en.wikipedia.org/wiki/Pastoral][pastoral]] lyric, German /Shepherd Poetry/ of the
 post-Thirty Years War seventeenth century, or even the Greek Arcadian
 /Bucolic/ traditions, and, of course predating and fully unaware of
-any of our New Age Eastern-slash-shamanism mashups.[fn:146] They found
+any of our New Age Eastern-slash-shamanism mashups.[fn:147] They found
 something entirely new and, dare I say, as authentic as
 possible. Again, Nature capitalised, which proceeded to explore how
 nuanced nature could be. Here is a more sober quote from 23-year-old
@@ -3626,10 +3773,10 @@ Unlike many Romantic Era "explainers" who viewed nature through a
 purely symbolic or philosophical lens, Clare focused in on the
 micro-details of the English countryside—--bird habitats, wildflowers,
 insects, and seasonal shifts (e.g., /The Nightingale's Nest/). His
-work mourns especially the so-called /inclosures/,[fn:147] the
+work mourns especially the so-called /inclosures/,[fn:148] the
 destruction of communal rural life, the fencing of open fields, and
 the felling of trees, linking ecological devastation directly to
-social and personal displacement leading to /anomie/.[fn:148]
+social and personal displacement leading to /anomie/.[fn:149]
 
 Some of John Clare's most emotionally powerful poems dealt with these
 /inclosures/. Here are lines from his /The Lament of Swordy Well/
@@ -3656,17 +3803,17 @@ mirror, a sublime, ineffable backdrop, a metaphysical gateway to the
 infinite. Clare, a working-class agricultural laborer, gave the
 perspective of nature as a threatened home. Novalis in /The Novices of
 Sais/ treats nature as a vast, mystical puzzle or /cipher/ (in German
-/Chiffernschrift/) where lifting the veil of Isis[fn:149] reveals the
+/Chiffernschrift/) where lifting the veil of Isis[fn:150] reveals the
 unity of the human mind and the cosmos. Clare, however, never reaches
 for such altitude. For Clare, nature is not an abstract idea or a
 universal spirit, rather, a specific brook, a single crooked oak, or
-the particular patch of clover at Swordy Well.[fn:150]
+the particular patch of clover at Swordy Well.[fn:151]
 
 Novalis and Clare can be seen as a contrast between nature
-transcendent versus nature immanent.[fn:151] Romanticism as presented
+transcendent versus nature immanent.[fn:152] Romanticism as presented
 by its explainers, then and now, waxed philosophical, while my
 principals typically kept things immediate and immanent primarily
-through poetry and poetizing.[fn:152] It comes down to what "stirs"
+through poetry and poetizing.[fn:153] It comes down to what "stirs"
 more, a poem or an intellectualization? If we read a scholarly history
 tome on the British enclosures, are we ever brought to the touching
 immediacy of the bees suffering and dying from loss of habitat? If we
@@ -3710,7 +3857,7 @@ deign to face.
 Besides nature, the modern ivory tower wants my principals, as for
 example Berlin argues, to have been more in tune with their senses,
 more impulsive, less emotionally suppressed---out to downright
-sensual.[fn:153] And so when not signalling political correctness,
+sensual.[fn:154] And so when not signalling political correctness,
 modern scholars simply patronise as did Woolf, she like a
 developmental psychologist describing children. I am constantly
 confronted with how modernists so widely miss what being instinctual
@@ -3817,8 +3964,8 @@ Supports me like imperial drams
 One fallout due to the Wordsworths' and Coleridge's "regionalism" was
 the [[https://en.wikipedia.org/wiki/Lake_District][Lake District]] becoming the modern world’s first eco-literature
 tourist destination, now a national park with sixteen million visitors
-a year.[fn:154] Again, we find none of Hemingway's adventure and
-danger in Wordsworth's /Home at Grasmere/[fn:155]
+a year.[fn:155] Again, we find none of Hemingway's adventure and
+danger in Wordsworth's /Home at Grasmere/[fn:156]
 
 #+begin_verse
 ...
@@ -3942,7 +4089,7 @@ subsequent Marxist surge?
 And therein lies so much of the irony and paradox of what my
 principals stirred up. What sense did naming William "Dances With
 Daffodils" Wordsworth poet laureate of the British Empire
-make?[fn:156] No, indeed, what the Romantic Era poets and artists
+make?[fn:157] No, indeed, what the Romantic Era poets and artists
 created was, as we might categorise (sic) it, a very /underground/
 aesthetic, an anti-movement that blanched and faded in the presence of
 political debate, that called no seekers, no bhikkhus, no one
@@ -3950,12 +4097,12 @@ torturing themselves into the lotus position to seek higher spiritual
 planes. Grim was the new industrial urban world where the once
 blithely subsistence peasants was compelled to migrate into hellscape
 cities to become wage slaves, living in squalor, hunger, and
-exploitation. /Homo homini lupus/ [fn:157] had raised its terrible
+exploitation. /Homo homini lupus/ [fn:158] had raised its terrible
 head in a new and awful way. The /radical philosophers/, as the
 proto-Marxist activists were called by some, attacked seeking to
 violently wrest power from the wealthy, i.e., the modern haves versus
 the have-nots. Marxist dialectics insisted that when the gradient
-became too great necessarily the revolution begins.[fn:158] But my
+became too great necessarily the revolution begins.[fn:159] But my
 principals seemed mute. Or were they?
 
 From the start many opposed what Romanticism seemed to be doing and
@@ -3997,16 +4144,16 @@ This acceptance of Napoleon's vaguely hinted at republicanism and
 supposed modernisations led many German intellectuals to forgive
 whatever destruction the French invasion caused, for in the end the
 crazy quilt of backwards German postage-stamp-sized principalities
-would finally be forced into the "modern era."[fn:159] Or so the
+would finally be forced into the "modern era."[fn:160] Or so the
 thinking went. But not all were on board. For example, leading
 Romanticist painter [[https://en.wikipedia.org/wiki/Caspar_David_Friedrich][Caspar David Friedrich]] with his /[[https://en.wikipedia.org/wiki/The_Chasseur_in_the_Woods][Der Chasseur im
-Walde]]/[fn:160] (/The Chasseur [soldier] in the Forest/) from 1814
+Walde]]/[fn:161] (/The Chasseur [soldier] in the Forest/) from 1814
 depicts a sort of comeuppance for arrogant French modernisation
 against timeless, indomitable German Nature. His visual metaphor has a
 single French soldier apparently under a spell, obviously lost and
 separated from the French retreat from Russia, while the symbol of
 doom, the raven, waits. If any painter understood D&G, it was Caspar
-David Friedrich.[fn:161] Perusing his works, we see he /never/ stoops
+David Friedrich.[fn:162] Perusing his works, we see he /never/ stoops
 to fright memes, but delivers an exquisitely /liminal/ darkness. More
 about Friedrich's Gothic and liminality ahead...
 
@@ -4019,7 +4166,7 @@ there is no end; and much study is a weariness of the flesh. \\
 #+end_quote
 
 And yet academe's version of so-called Romanticism is still a very big
-elephant in the middle of our darkly-inclining room.[fn:162] And so
+elephant in the middle of our darkly-inclining room.[fn:163] And so
 what to do with this beast wont to obfuscate, to blunt and talk to
 death the work of my genial, gifted principals? When not /completely/
 missing the Dark Muse point, academia wants to pigeonhole it as gothic
@@ -4057,7 +4204,7 @@ principals, helped talk Romanticism into existence---the Jena Set,
 Coleridge, Germaine de Staël, Emerson in America, et al.---but again,
 I believe the actual principals were far-sighted, inward-gazing,
 quasi-timeless unicorns not following guidelines nor living up to
-anybody's expectations.[fn:163] ... and most certainly they did not
+anybody's expectations.[fn:164] ... and most certainly they did not
 "write to spec" or pastiche, as was fairly obviously the case with
 gothic horror novelists. /And so I say once more sifting through all
 the academic chaff gets us nowhere versus simply reading and silently
@@ -4076,7 +4223,7 @@ unfortunately wore both creator and explainer hats: Samuel Taylor
 Coleridge and Edgar Allan Poe. With them we see how their creations
 might take us into the ephemeral mists of Romanticism's subtleties and
 sublimities, while their intellectualizations and pontifications
-thereof only sound windy, if not shrill out to ridiculous.[fn:164] And
+thereof only sound windy, if not shrill out to ridiculous.[fn:165] And
 yet the urban salons of the time necessarily trafficked in rational,
 left-brain talk and copy. And this is for me the /crisis of
 Romanticism/, i.e., the huge divide between the creators and their
@@ -4094,7 +4241,7 @@ than a day, with imitations instantly springing up like mushrooms
 after rain. However, in the closing years of the eighteenth century
 there just seemed to be something in the air, which, fatefully, came
 to be called Romanticism, called so first by Jena Set founder
-Friedrich Schlegel[fn:165] The prima facie seeds were works from
+Friedrich Schlegel[fn:166] The prima facie seeds were works from
 Coleridge and Wordsworth's collaboration /Lyrical Ballads/ (first
 edition) appearing in 1798 and Novalis' /HttN/ in 1800. And yet my
 principal principal, Emily Brontë, wrote decades later and arguably
@@ -4108,7 +4255,7 @@ Germany between 1898 and 1899, but were there only to save money and
 perhaps learn German. They apparently had no idea of Novalis or Jena
 Romanticism starting up at that time!
 
-What is called /Early German Romanticism/[fn:166] began when Novalis'
+What is called /Early German Romanticism/[fn:167] began when Novalis'
 /HttN/ burst upon the scene in the very first year of the nineteenth
 century. Clear to me, however, is that /HttN/ was a one-off that came
 out of the blue, thus, certainly not intentional, positioned for, or
@@ -4116,7 +4263,7 @@ tailored to any specific trend or agenda. Contrast this with Goethe's
 play /[[https://en.wikipedia.org/wiki/Iphigenia_in_Tauris_(Goethe)][Iphigenia in Tauris]]/ (versions in 1779, 1781, 1786), based on
 Euripides' original, and specifically meant to showcase Goethe's ideal
 of modern classicism, i.e., his and Friedrich Schiller's [[https://en.wikipedia.org/wiki/Weimar_Classicism][Weimar
-Classicism]].[fn:167] Enter the /Jena Set/, centred around the Schlegel
+Classicism]].[fn:168] Enter the /Jena Set/, centred around the Schlegel
 brothers, August Wilhelm and Friedrich, along with August's wife
 Caroline, who seized upon the mostly absentee Novalis as their boy
 wonder /Liebling/ mascot---and the conflation of producer and
@@ -4138,7 +4285,7 @@ theorising and intellectualisations. Alas.
 
 /Dark Romanticism/ (DR), mentioned above, would be an even more
 unfortunate academe box sporting the adjective dark. At its centre was
-supposedly [[https://en.wikipedia.org/wiki/Edgar_Allan_Poe][Edgar Allan Poe]].[fn:168] Alas but the Wikipedia description
+supposedly [[https://en.wikipedia.org/wiki/Edgar_Allan_Poe][Edgar Allan Poe]].[fn:169] Alas but the Wikipedia description
 of DR trots out all the negative stereotypes of Dark. As one
 biographer noted, Poe struggled all his short adult life to make a
 living as a writer and poet. One supposed quote of his said
@@ -4244,7 +4391,7 @@ virtuous woman Leanore. Allow me, please.
 And so here I want to make a very important point about my principals,
 to be sure, /that they were only vessels,/ those particular mortals
 the Muses chose to be their emissaries. This angle is well developed
-in the Hollywood film /[[https://en.wikipedia.org/wiki/Amadeus_(film)][Amadeus]]/ where Mozart[fn:169] was depicted as
+in the Hollywood film /[[https://en.wikipedia.org/wiki/Amadeus_(film)][Amadeus]]/ where Mozart[fn:170] was depicted as
 an immature, outta-control brat, while all the same the conduit of
 heavenly music. As alluded above, Novalis was likely just such a
 boy-wonder Amadeus sort, Poe often enough mercurial, Emily Brontë
@@ -4419,7 +4566,7 @@ I would add that Poe, of my principal principals, was undoubtedly the
 best educated and informed. He would have known Greek mythology best,
 i.e., all about [[https://en.wikipedia.org/wiki/Thanatos][Thanatos]], Nyx, Hypnos, the Underworld and, in general,
 the classic Greek proto-gothic take on death and night. And yet he
-delivers in his /Annabel Lee/ our new sort of Dark Muse.[fn:170]
+delivers in his /Annabel Lee/ our new sort of Dark Muse.[fn:171]
 
 ** Emily Brontë's (unintended?) worldview
 
@@ -4432,11 +4579,11 @@ Here I will simply and plainly state (gush) that Emily Jane Brontë is
 the very centre of my Dark Muse. Through just a handful of her poems
 she embodies for me the heart and soul of what I consider /base/ Dark
 and /real/ Romanticism. But as mentioned above, she has largely been
-left out of any Romanticism boxing or packaging.[fn:171]
+left out of any Romanticism boxing or packaging.[fn:172]
 
 Though many are surprised when I say forget her book /Wuthering
 Heights/, which for me is just stock old-school gothic, however
-artistically potent we may find it.[fn:172] I said this before---and,
+artistically potent we may find it.[fn:173] I said this before---and,
 yes, it may seem odd and counter-intuitive---but prose, loaded down
 with depictions of human mundanity as it must be, is doomed, as it
 simply cannot do for Dark what poetry can. Likewise, Poe lost much
@@ -4450,20 +4597,20 @@ as always, YMMV, your mileage may vary...
 
 Of course there's no denying the human being is very
 narrative-oriented. Basically, we crave /original time/ mythology. But
-a telling, a story must be of legend import and gestalt;[fn:173]
+a telling, a story must be of legend import and gestalt;[fn:174]
 otherwise, it runs the risk of being confusing, misleading, that is to
 say /false/ legend, exciting our psychic legend receptor sites,
 stirring up archetypes, only to lead us hither and thither, but in the
 end doing us no real service for all the innervation. Which eventually
-can only lead to burnout and collective madness.[fn:174] What?!
+can only lead to burnout and collective madness.[fn:175] What?!
 Really? Yes! And where did I get such a crazy idea? From a Native
 American on the Blackfoot Reservation many years ago who adamantly
 insisted his people's traditional legends were true and not just
-children's fairy tales. He insisted[fn:175] our white-man science was
+children's fairy tales. He insisted[fn:176] our white-man science was
 pointless and told us nothing worth knowing, and, worse!, that our
 fictional novels, plays, and films were /false legends/, and that we
 were a bunch of hapless, delusional fools chasing after false
-legends![fn:176] Not kidding. But as has (thankfully!) often happened
+legends![fn:177] Not kidding. But as has (thankfully!) often happened
 in my life, this encounter knocked another layer of scales from my
 eyes and light shined through, connections and eurekas ensued.
 
@@ -4494,10 +4641,10 @@ in so doing you will hopefully be able to make this magical Negative
 Capability suspension of Nature, Dark, and Christianity hover above
 your own heart and mind. Problematic, however, is how some forty-four
 of her poems are referencing her [[https://en.wikipedia.org/wiki/Paracosm][paracosm]], her fantasy land
-/[[https://en.wikipedia.org/wiki/Gondal_(fictional_country)][Gondal]]/,[fn:177] and without any surviving backstory, they are
-obscure and cannot really be fathomed today.[fn:178] Still, the
+/[[https://en.wikipedia.org/wiki/Gondal_(fictional_country)][Gondal]]/,[fn:178] and without any surviving backstory, they are
+obscure and cannot really be fathomed today.[fn:179] Still, the
 remaining poems are gold. I will now single out three key (non-Gondal)
-poems[fn:179]
+poems[fn:180]
 
 + /The night is darkening round me/ (once more),
 + /I'll come when thou art saddest/ and
@@ -4597,7 +4744,7 @@ something of some incomprehensible Beyond.
 
 Indeed, if she were truly marginal and bat-like, not so very anchored,
 not so bought into the "real," mundane world, if she had /shunned the
-common paths that other run/,[fn:180] then this twilight storm across
+common paths that other run/,[fn:181] then this twilight storm across
 the previously benign wastelands would surely have confronted her with
 a compelling alternative to the profane, real world. Instead of an
 "everywhere," mapped and ultimately dominated by humans, she glimpses
@@ -4615,8 +4762,8 @@ vulnerability, and ultimately transport.
 *** Von Droste-Hülshoff's versus Brontëan Nature 
 
 The German poetess [[https://en.wikipedia.org/wiki/Annette_von_Droste-H%C3%BClshoff][Annette Freiin von Droste zu Hülshoff]] (1797 -
-1848)[fn:181] in her /Der Knabe im Moor/ (/The boy on the moor/ first
-appearing in 1842)[fn:182] likewise speaks of Nature's power as
+1848)[fn:182] in her /Der Knabe im Moor/ (/The boy on the moor/ first
+appearing in 1842)[fn:183] likewise speaks of Nature's power as
 darkness descends. However, Droste means to bring to us the /fear/ of
 nature as a superstitious peasant lad would experience it. Here is my
 free prose translation of the first stanza
@@ -4696,17 +4843,17 @@ do, nor go where they cannot go, nor understand what they cannot
 understand/. For all intents and purposes, the moorlands are full of
 evil after dark, full stop. No attempt at disabusing the commoner of
 superstitions is really possible. Droste's is a stasis attitude, thus,
-keep things simple and steady is the mantra of the day.[fn:183]
+keep things simple and steady is the mantra of the day.[fn:184]
 
 We may contrast this with Emily Brontë's more Protestant-influenced
 understanding of her heath. Hers was not the immemorial Catholic
 peasant mentality, rather, that of an informed Protestant cleared of
-the eisegesis,[fn:184] post-scripture metaphysics supposedly
+the eisegesis,[fn:185] post-scripture metaphysics supposedly
 dominating Catholicism. To give an indication of how different
 Catholics and Protestants are on metaphysical phenomena, consider how
 thousands of saints are officially recognised by the Catholic
 church---most having qualified as saintly due to some metaphysical,
-paranormal religious experience.[fn:185] Saintless Protestants, on the
+paranormal religious experience.[fn:186] Saintless Protestants, on the
 other hand, would seem to exclude anything paranormal miraculous not
 mentioned directly in the Old or New Testament of the Bible. Here is
 Günter Grass from his novel /The Flounder/ speaking of a priestess of
@@ -4816,13 +4963,13 @@ private death-bed event of the utmost consequence. Still, the human is
 and so is threatened by this truest doom... And most strikingly,
 /there is little to none of the "good news" of Jesus in this corner of
 the Brontëan world/. Emily no truck with Christ; Charlotte no truck
-with missionaries;[fn:186] Anne floating passive and resigned...
+with missionaries;[fn:187] Anne floating passive and resigned...
 
 I believe no one sees God quite like Haworth Emily did, no one in or
 out of scripture has described a more ominous and material meeting of
 God and man. But then with whom could she have ever spoken about such
 things? Her cleric father? Doubtful, he too much the Church of England
-company man.[fn:187] Charlotte, Anne? Perhaps. And yet some impasse
+company man.[fn:188] Charlotte, Anne? Perhaps. And yet some impasse
 might have prevented that, antagonisms, /codependency/ ruts as we might
 now say. After all, she hid most of her poetry from the world. Here is
 another insight into her mind, a poem called /The Philosopher/
@@ -4965,7 +5112,7 @@ Dutiful Anne would have sung properly. Charlotte perhaps less so. But
 Emily might have only mouthed the words. No coward soul was hers,
 faith so very strong---but then this Christian triumphalist
 boosterism, this perfunctory marching behind the Christian torch
-probably left her in a state of ennui.[fn:188]
+probably left her in a state of ennui.[fn:189]
 
 Of course Emily's wish for nothing more than what she had of precious
 Nature on Earth might have been a literary device, a poetising not
@@ -5018,7 +5165,7 @@ timeless, but then was often seen as all too twee nostalgic. What then
 is going on with nostalgia? What are we doing when we are nostalgic?
 
 The Brontë sisters languished in obscurity most of their
-lives,[fn:189] but as they gradually gained popular recognition in the
+lives,[fn:190] but as they gradually gained popular recognition in the
 latter half of the eighteenth century, Victorian Neo-Romantics kept up
 with portraying a softer, kinder Britain separate from the capitalist
 industrialist, imperialist militarist reality. Miss Jane Eyre,
@@ -5065,7 +5212,7 @@ Britain longed for by the nostalgia-heavy, Romanticism-influenced
 Pre-Raphaelites. Great ruing and regretting permeated Victorian
 parlour society vis-à-vis the real world, spurring them to search the
 earlier Romantic Era and to see in nature vitality and
-salvation. Notice to the right Millais' /The Blind Girl/.[fn:190] This
+salvation. Notice to the right Millais' /The Blind Girl/.[fn:191] This
 was the down-home England they sought and idealised over the harsh
 realities of colonialism and imperialism, the horrific suffering of
 the urban industrial wastelands Charles Dickens came to chronicle over
@@ -5112,7 +5259,7 @@ on the part of MacPherson.
 Arthur Conan Doyle believed in fairies. Julia Margaret Cameron, half
 of her life spent after 1850, conjured nostalgia in her
 ground-breaking photography with its soft-focus and historical
-themes.[fn:191] Nostalgia, originally a medical condition,[fn:192]
+themes.[fn:192] Nostalgia, originally a medical condition,[fn:193]
 morphed into the social-psychological phenomenon of idolising the
 past, vulgar nostalgia selectively reviving, reanimating hoped-for
 aspects of the past. Nostalgia's motivation? Again, eighteenth-century
@@ -5142,7 +5289,7 @@ about home. Ursula Le Guin said an adult is not a dead child, rather a
 child that survived. But can that child in us take a faery
 hand-in-hand and return to the water and the wild?  Faerie as a
 hyper-idealised European homeland paralleling Abrahamic
-Middle-eastern Eden? Consider Elizabeth Siddal, (1829 - 1862)[fn:193]
+Middle-eastern Eden? Consider Elizabeth Siddal, (1829 - 1862)[fn:194]
 model, artist, poetess, her /Gone/
 
 #+begin_verse
@@ -5246,7 +5393,7 @@ an egregious desensitisation regime spreading throughout society. And
 so they threw /re-sensitisation/ at it. The stereotypical middle-class
 industrialist rising during the Enlightenment was a pragmatic
 utilitarian who, after absorbing the message of Adam Smith's /The
-Wealth of Nations/ (1776), had shucked off [[https://en.wikipedia.org/wiki/Noblesse_oblige][noblesse oblige]],[fn:194]
+Wealth of Nations/ (1776), had shucked off [[https://en.wikipedia.org/wiki/Noblesse_oblige][noblesse oblige]],[fn:195]
 the New Testament beatitudes, and any lingering other-century
 nostalgia and sentimentality to forge ahead as the consummate
 self-reliant individualist who was laser-focused on financial
@@ -5390,7 +5537,7 @@ Individual Training), I received my permanent assignment to West
 Germany. My first location was far out on the Bohemian frontier, deep
 in the /[[https://en.wikipedia.org/wiki/Bavarian_Forest][Bavarian Forest]]/ where the Army and Air Force operated a small
 mountaintop electronic eavesdropping post near the tiny village of
-[[https://en.wikipedia.org/wiki/Rimbach,_Upper_Palatinate][Rimbach]].[fn:195] We were less than one hundred Americans "on the
+[[https://en.wikipedia.org/wiki/Rimbach,_Upper_Palatinate][Rimbach]].[fn:196] We were less than one hundred Americans "on the
 economy," which meant we had no base nor barracks, rather, lived out
 amongst the locals. My rooms were with a farmer family in a house just
 below the /haunted/ Lichteneck [[https://de.wikipedia.org/wiki/Burg_Lichteneck_(Oberpfalz)][castle ruins]] overlooking the wild,
@@ -5412,7 +5559,7 @@ For the first time in my life I was not plugged into the all-consuming
 American social-psychology spew and its blighting, domineering,
 Zeitgeist-wrangling media. Everything around me felt old, /very/ old,
 the local Bavarians connected to something else, perhaps a fairytale
-that was now in suspended animation.[fn:196] And when I was handed a
+that was now in suspended animation.[fn:197] And when I was handed a
 copy of /Lord of the Rings/ and I first learned of Hobbits and the
 Shire, yes, I thought, this is the Shire! As Fall turned into Winter I
 spent every free moment hiking the forested ridge trails. It was as if
@@ -5453,7 +5600,7 @@ here frustrate me with their obstinate cluelessness, especially their
 pointedly anti-Dark attitudes. Pictures may be worth thousands of
 words, but our D&G vibe up here must be experienced to be truly
 appreciated. I routinely get tiny glimpses of the shadow and magic
-realm just for looking out at my moonlit /Inland Sea/[fn:197] over the
+realm just for looking out at my moonlit /Inland Sea/[fn:198] over the
 treetops of dark spruce and gnarled, bare aspen. As Haworth Emily has
 taught me, nature is the original D&G.
 
@@ -5462,7 +5609,7 @@ more sea-like than any lake. To my thinking, a lake is much smaller
 and much---plainer, simpler. The enormity of our Inland Sea means she
 is often violent like any sea or saltwater ocean. No friendly little
 puddle for beer-and-brats picnickers, speedboat and jet ski riffraff
-is she.[fn:198] To be sure, one senses a mighty /présence/ on her
+is she.[fn:199] To be sure, one senses a mighty /présence/ on her
 shores, often s subtle D&G, if not openly angry and malevolent on a
 dark and stormy night.
 
@@ -5474,10 +5621,10 @@ as with the American West, Alaska, or Hawaii with their "natural
 wonders" postcard vistas every few miles. /See the USA in your
 Chevrolet/ skipped the North Shore. Again, a moodiness often prevails,
 setting up the D&G subtle-to-sublime pathway. But as I'm saying, dark
-musers like myself are thin on the ground in this place.[fn:199] Which
+musers like myself are thin on the ground in this place.[fn:200] Which
 might have a silver lining in that I have a perfect laboratory to test
 whether D&G is /nature or nurture/. For example, if I see no
-past-century architecture,[fn:200] if I have no like-minded community
+past-century architecture,[fn:201] if I have no like-minded community
 to mutually re-enforce D&G proclivities, then any dark musing must
 come from the actual place itself, hence, nature over nurture, right?
 
@@ -5501,12 +5648,35 @@ the past, thereby comparing them to what I see here...
 
 **** Thoreau and Walden Pond
 
+#+begin_quote
+The sad memory of departed friends is soon incrusted over with sublime
+and pleasing thoughts, as their monuments are overgrown with
+moss. Nature doth thus kindly heal every wound. By the mediation of a
+thousand little mosses and fungi, the most unsightly objects become
+radiant of beauty. There seem to be two sides to this world, presented
+us at different times, as we see things in growth or dissolution, in
+life or death. For seen with the eye of a poet, as God sees them, all
+are alive and beautiful; but seen with the historical eye, or the eye
+of the memory, they are dead and offensive. If we see Nature as
+pausing, immediately all mortifies and decays; but seen as
+progressing, she is beautiful.
+#+end_quote
+
+There is a poetizing just from our nostalgic reception of the
+"flowery" language employed in Thoreau's pre-Civil War world. This
+particular passage is from /[[https://en.wikisource.org/wiki/Early_Spring_in_Massachusetts_(1881)][Early Spring in Massachusetts]]/, the March
+13, 1841 entry. It would seem to touch on my nature ubiquitous theory,
+of the struggle between growth and decay, nature's division into birth
+and growth versus decay and death. But as I contend, nature is both
+full of naturally-occurring D&G, which then elicits D&G aesthetics we
+work into the arts..
+
 A particular North Shore social-psychological phenomenon is the large
-numbers of people who relocate here from the Midwestern urban
-city-states, e.g., Chicago and especially the Twin Cities, ostensibly
-to /reinvent/ themselves, especially as some latter-day version of a
-Henry David Thoreau[fn:201], roughly in tune with what he said in his
-memoir /[[https://en.wikipedia.org/wiki/Walden][Walden or, Life in the Woods]]/
+numbers of people who relocate here from the sprawling Midwestern
+urban city-states, e.g., Chicago and especially the Twin Cities,
+ostensibly to /reinvent/ themselves, especially as some latter-day
+version of a Henry David Thoreau[fn:202], roughly in tune with what he
+said in his memoir /[[https://en.wikipedia.org/wiki/Walden][Walden or, Life in the Woods]]/
 
 Let me start with a contrast between Thoreau and the example of Zilpah
 White (c. 1738–1820), a formerly enslaved woman who lived
@@ -5566,7 +5736,7 @@ with Americana faux country-western Appalachian theme music playing
 But then what are we supposed to be doing up here? Legions of tourists
 spend their vacation time and money here. If I'm getting, pursuing D&G
 vibes, I won't pretend to know what they are getting out of this
-place.[fn:202] And as I'm saying, many decide to be here permanently,
+place.[fn:203] And as I'm saying, many decide to be here permanently,
 thus, begin their North Shore lives of expectation---that their
 childhood memories of singing Kumbaya around the campfire and the
 general vacation magic will, /must/ become 24/7/365.
@@ -5616,7 +5786,7 @@ interaction with any "real" reality.
 #+end_quote
 
 A one-word definition of hyperreality has often simply been
-/porn/.[fn:203] And so I wonder what are these idealist, progressive
+/porn/.[fn:204] And so I wonder what are these idealist, progressive
 college-gradders hoping to experience with their brief, voyeuristic
 proximity to traditional, human-powered boats? But then what would the
 offending hooligan from his world of NASCAR, "contemporary" country
@@ -5628,7 +5798,7 @@ this is the North Shore resort town theatre I experience daily.
 
 **** Follow the dopamine
 
-In Hamsun's /[[https://en.wikipedia.org/wiki/Growth_of_the_Soil][Growth of the Soil]]/[fn:204] (Norwegian: /Markens Grøde/),
+In Hamsun's /[[https://en.wikipedia.org/wiki/Growth_of_the_Soil][Growth of the Soil]]/[fn:205] (Norwegian: /Markens Grøde/),
 set in frontier Norway during the second half of the nineteenth
 century, Gustaf the mine worker shows up periodically at Isak's remote
 farm, Sellanraa, with a harmonica and often plays and entertains. The
@@ -5702,7 +5872,7 @@ adaptation/, i.e., the brain’s notorious tendency to normalize high
 levels of stimulation, thereby, throwing us after more stimulation.
 
 Is it any wonder that monks and nuns across the centuries, of all
-religions have prescribed lives of extreme [[https://en.wikipedia.org/wiki/Asceticism][asceticism]] and self-denial?[fn:205]
+religions have prescribed lives of extreme [[https://en.wikipedia.org/wiki/Asceticism][asceticism]] and self-denial?[fn:206]
 Somehow we have always known that dopamine and its management have
 far-reaching social-psychological consequences. Dopamine in this light
 seems like a slippery slope---engage with it and immediately find
@@ -5764,9 +5934,9 @@ dazzling striking amazing. This is a lower-key for sure. Wealthy
 people are here; but this is certainly not the ostentatious, celebrity
 scene like, e.g., Jackson Hole, Wyoming, nor dynastic "old money"
 like, e.g., Newport, Rhode Island. No, we're not in that
-league.[fn:206] A memorable advertisement poster for Arrowhead tourism
+league.[fn:207] A memorable advertisement poster for Arrowhead tourism
 showed a twilit Boundary Waters wilderness lake with the tagline
-"Stirred not shaken."[fn:207] I'm sure some have their own sort of
+"Stirred not shaken."[fn:208] I'm sure some have their own sort of
 Dark Muse moments, but then lack the cultural background to process
 (embellish?) and formally identify them as such. For example, our
 so-called northern lights, the aurora borealis, give pause, are
@@ -5845,7 +6015,7 @@ But only spirit wandering wide
 Through infinite immensity.
 #+end_verse
 
-And here's something similar from [[https://en.wikipedia.org/wiki/Lord_Byron][Byron]][fn:208]
+And here's something similar from [[https://en.wikipedia.org/wiki/Lord_Byron][Byron]][fn:209]
 
 #+begin_verse
 I live not in myself, but I become				
@@ -5881,7 +6051,7 @@ In closing, I doubt Grand Marais will ever be my sepulchre by the
 sea. I may eventually move on to where the cemeteries are bigger, the
 buildings older, the people more openly darkly-inclined. Or just find,
 wherever they may be, a niche amongst those who acknowledge there can
-be a darkness in the day and a lightness arriving at twilight.[fn:209]
+be a darkness in the day and a lightness arriving at twilight.[fn:210]
 But here is so much of Nature if I will keep after her. And in so
 chasing Nature, I in my own modern-era way embrace the "dark half" as
 well---deterioration and Death.
@@ -6121,97 +6291,103 @@ their earthly locations---Haworth, West Yorkshire, for the former and
 Amherst, Massachusetts, for the latter.
 
 [fn:49] Thomas Carlyle's [[https://en.wikipedia.org/wiki/Natural_Supernaturalism][Natural Supernaturalism]], as well as other
-works by him employ capital-n Nature ... which is completely
-different from any poetic /Nature/ I mean to describe. Carlyle was a
-translator of and spokesman for Novalis (see below), who
-intellectualized on nature. But intellectualizing nature is
-fraught---my efforts here notwithstanding. I say we may only poetize
-nature into Nature. More later on Novalis. I'm also dismissive
-of Emerson and his essay [[https://en.wikipedia.org/wiki/Nature_(essay)][Nature]]. More later on Emerson and Thoreau.
+works by him employ capital-n Nature ... which is completely different
+from any poetic /Nature/ I mean to describe. Carlyle was a translator
+of and spokesman for Novalis (see below), who intellectualized on
+nature. But as I contend intellectualizing nature is fraught---my
+efforts here notwithstanding. /I say we may only poetize nature into
+Nature/. More later on Novalis. I'm also dismissive of Emerson and his
+essay [[https://en.wikipedia.org/wiki/Nature_(essay)][Nature]]. More later on Emerson and Thoreau.
 
-[fn:50] What ever happened to the human as "partakers of the divine
-nature?"
+[fn:50] Consider [[https://en.wikipedia.org/wiki/Simone_Weil][Simone Weil]], who famously wrote "...attention, taken
+to its highest degree, is the same thing as prayer." We'll see a form
+of this with Thoreau later.
 
-[fn:51] Jesus of Nazareth left the wilds and rejected his cousin John
+[fn:51] ...exclusively for our personal benefit? We are a social
+species, as Donne said, none of us on an "island." /Can we
+existentially defy in the vacuum of the self/?
+
+[fn:52] Jesus of Nazareth left the wilds and rejected his cousin John
 the Baptist's back-to-nature hermit rewilding to concentrate on towns
-and cities. Buddha likewise. Telling...
+and cities. Buddha likewise. Quite telling for me...
 
-[fn:52] Thoreau's writings were often prose-poetic without
-specifically trying to go from small-n nature to capital-N
-Nature. However, he was adamant that we not continually destroy wild
-places. Every community should have adjacent large tracts of set-aside
+[fn:53] Thoreau's writings were often prose-poetic without
+specifically trying to marshal some metaphysical trek from small-n
+nature to capital-N Nature. However, he was adamant that we not
+continually destroy wild places, evoking some sense of the
+sacred. Every community should have adjacent large tracts of set-aside
 wilds, he insisted.
 
-[fn:53] Is it not ironic how nearly all lifeforms that attempt to
+[fn:54] Is it not ironic how nearly all lifeforms that attempt to
 share our modern human environments uninvited are considered invasive,
 noxious vermin, pests to which we have developed almost hysterical
 revulsion? Back in the day there was an indoor and an outdoor
 ecosystem.
 
-[fn:54] Though /cotton/ was rapidly becoming a global commodity, both
+[fn:55] Though /cotton/ was rapidly becoming a global commodity, both
 cotton and wool fabrics eventually being produced in steam-powered
 factories as the Industrial Age reached its inflexion point of growth.
 
-[fn:55] In any modern (non-organic Amazon Whole Foods-style) chain
+[fn:56] In any modern (non-organic Amazon Whole Foods-style) chain
 supermarket I'm sure less that 1% of the food items come from a truly
 local source. Nearly everything is shipped in from often far afar.
 
-[fn:56] ...e.g., what is a flower garden but a derivative, a mock-up
+[fn:57] ...e.g., what is a flower garden but a derivative, a mock-up
 of an original place out in the wilds, albeit with the pretty bits
 super-amplified idealised, the not-so-pleasant bits left, weeded out?
 Again, this is Baudrillard's [[https://en.wikipedia.org/wiki/Hyperreality][hyperreality]], which we'll discuss below.
 
-[fn:57] How often is a Shakespeare character out communing with
+[fn:58] How often is a Shakespeare character out communing with
 nature? Never?...
 
-[fn:58] Churches were typically built in the centre of a town or city
+[fn:59] Churches were typically built in the centre of a town or city
 on the highest ground. I once heard that to this day no building in
 Vienna may be built taller than the tower of St. Stephen's Cathedral.
 
-[fn:59] We'll explore the G part of D&G in some detail below.
+[fn:60] We'll explore the G part of D&G in some detail below.
 
-[fn:60] Skyline of Orbit City from /The Jetsons/ cartoon sitcom
+[fn:61] Skyline of Orbit City from /The Jetsons/ cartoon sitcom
 ca. 1962 \\
 [[file:images/jetsonshouse1.jpg]] \\
 \\
 
-[fn:61] Human population grew 60% between 1800 and 1900, and a
+[fn:62] Human population grew 60% between 1800 and 1900, and a
 whopping 275% between 1900 and 2000!
 
-[fn:62] Have we just discovered why so much "literary fiction" is
+[fn:63] Have we just discovered why so much "literary fiction" is
 essentially flogging existential meaninglessness out to downright
 absurdism? If the common man wants to be titillated by fear (horror
 movies) and the literati by nihilism, **quo vadis**?!
 
-[fn:63] Is our relatively gradual separation from nature not a perfect
+[fn:64] Is our relatively gradual separation from nature not a perfect
 example of the [[https://en.wikipedia.org/wiki/Boiling_frog][boiling frog]] metaphor?
 
-[fn:64] Compare Klages' take on Chicago to that of Carl Sandburg in
+[fn:65] Compare Klages' take on Chicago to that of Carl Sandburg in
 his /Chicago/, possibly his best-known: /Hog Butcher for the World,
 Tool Maker, Stacker of Wheat, Player with Railroads and the Nation's
 Freight Handler; Stormy, husky, brawling, City of the Big
 Shoulders.../ Sandburg is by contrast simply listing impressions. He's
 all but an amoral apologist...
 
-[fn:65] What became of Wordsworth's /[[https://www.poetryfoundation.org/poems/45560/to-a-highland-girl][To a Highland Girl]]/ shepherdess
+[fn:66] What became of Wordsworth's /[[https://www.poetryfoundation.org/poems/45560/to-a-highland-girl][To a Highland Girl]]/ shepherdess
 when she and her family were forced into an industrial urban slum? We
 can only hope she and her kin are in a better place now...
 
-[fn:66] ...which we will explore again below...
+[fn:67] ...which we will explore again below...
 
-[fn:67] In those days wild, untouched places were often referred to as
+[fn:68] In those days wild, untouched places were often referred to as
 wastelands.
 
-[fn:68] Where I live (the Arrowhead region of Northeast Minnesota) we
+[fn:69] Where I live (the Arrowhead region of Northeast Minnesota) we
 have two major bike races of over one hundred miles through our
 wilderness. Is this some sacrificial, ceremonial ritual to nature?
 Indeed, much of our "outdoor activities" here involve hardship and
 discomfort in a sort of "rite of passage" way.
 
-[fn:69] This could be an example of the general adage, /The bravest
+[fn:70] This could be an example of the general adage, /The bravest
 birds sing from the highest, safest branches./
 
-[fn:70] What is generally acknowledged as a clear breakthrough was
+[fn:71] What is generally acknowledged as a clear breakthrough was
 John Snow's tracing of the London cholera outbreak of 1854 back to
 certain London neighborhood public wells. This was strong proof of
 the [[https://en.wikipedia.org/wiki/Germ_theory_of_disease][contagion theory]]. However, it wasn't until the late nineteenth
@@ -6219,7 +6395,7 @@ century that Robert Koch and Louis Pasteur established the field of
 bacteriology and our modern scientific understanding of microscopic
 pathogens finally developed.
 
-[fn:71] The standard, "official" definition of /liminality/ is the
+[fn:72] The standard, "official" definition of /liminality/ is the
 quality or state of being in-between or on a threshold of change,
 where a person, group, or object moves from one stage, status, or
 condition to another. I find this general concept versus the idea of
@@ -6227,42 +6403,42 @@ the /liminal space/ as I mean it contradictory, hence, I'll expand on
 my own interpretation. Maybe watch [[https://youtu.be/4S0PKegDQlg?si=lUbekVupHwjMmBM8][this YouTube video]] of a haunted
 nighttime Victorian mansion.
 
-[fn:72] At your leisure, perhaps compare with /[[https://en.wikipedia.org/wiki/Hypnagogia][hypnagogia]]/, a
+[fn:73] At your leisure, perhaps compare with /[[https://en.wikipedia.org/wiki/Hypnagogia][hypnagogia]]/, a
 disoriented, surreal state that may come upon the mind right before
 falling fully asleep. Here's a quote: /Hypnagogic phenomena may be
 interpreted as visions, prophecies, premonitions, apparitions and
 inspiration (artistic or divine), depending on the experiencers'
 beliefs and those of their culture./
 
-[fn:73] How does the term /spatial haunting/ grab you?
+[fn:74] How does the term /spatial haunting/ grab you?
 
-[fn:74] ...and how does all this sync with dopamine, the hormone of
+[fn:75] ...and how does all this sync with dopamine, the hormone of
 expectations? More on dopamine later...
 
-[fn:75] [[file:images/FallThimbleberry.jpg]] \\
+[fn:76] [[file:images/FallThimbleberry.jpg]] \\
 \\
 
-[fn:76] /Saudade/ (Portuguese): A deep emotional state of nostalgic
+[fn:77] /Saudade/ (Portuguese): A deep emotional state of nostalgic
 or profound longing for an absent something or someone that is loved,
 often carrying a bittersweet pleasure.
 
-[fn:77] /Sehnsucht/ (German): A psychological state of deep longing,
+[fn:78] /Sehnsucht/ (German): A psychological state of deep longing,
 yearning, or craving for an ideal, alternative, or far-off reality
 that is felt as a sweet ache.
 
-[fn:78] /Mono no aware/ 物の哀れ (Japanese): The beautiful, gentle
+[fn:79] /Mono no aware/ 物の哀れ (Japanese): The beautiful, gentle
 sadness of witnessing the impermanence of things.
 
-[fn:79] See Dostoyevski's POEH just below.
+[fn:80] See Dostoyevski's POEH just below.
 
-[fn:80] The last, /fascinans/, is dead-centre what Emily Brontë is
+[fn:81] The last, /fascinans/, is dead-centre what Emily Brontë is
 saying to us in her keystone poem /The night is darkening round
 me/. Lots more about my favorite B-Sister below.
 
-[fn:81] Here we see a standard misuse of romanticism to mean
+[fn:82] Here we see a standard misuse of romanticism to mean
 idealisation. We'll clear this up later.
 
-[fn:82] The Japanese permaculture expert [[https://en.wikipedia.org/wiki/Masanobu_Fukuoka][Masanobu Fukuoka]] once said,
+[fn:83] The Japanese permaculture expert [[https://en.wikipedia.org/wiki/Masanobu_Fukuoka][Masanobu Fukuoka]] once said,
 /True culture arises from within nature, and is pure, modest, and
 simple./ Another very B&B quote from Fukuoka is /The ultimate goal of
 farming is not the growing of crops, but the cultivation and
@@ -6273,135 +6449,135 @@ industrialization and intellect. To him, when a society loses its
 connection to the land and the changing seasons, its culture becomes
 shallow, overly complex, and materialistic.
 
-[fn:83] As Bauman suggests, modern amorphous, unrooted, uprooted
+[fn:84] As Bauman suggests, modern amorphous, unrooted, uprooted
 humans are captive in prisons of their own existential creations. As I
 say, modern life has descended into various mix-and-match, self-styled
 /lifestyles/. We'll visit the French philosopher Baudrillard's take on
 this below.
 
-[fn:84] For example, instead of entering a local diner with all its
+[fn:85] For example, instead of entering a local diner with all its
 unique-to-place obligatory social-psychological interaction demands,
 we may now, the world over, walk into a generic fast-food chain
 restaurant and have an entirely detached, impersonal experience and
 eat a standardized "mono-meal."
 
-[fn:85] Lots more about what nature really is below.
+[fn:86] Lots more about what nature really is below.
 
-[fn:86] For reasons that will become apparent as we go, I will not
+[fn:87] For reasons that will become apparent as we go, I will not
 consider /urban gothic/, primarily because it is all but exclusively
 built around fright, horror, terror, therefore, meant to
 shock. Everything in urban gothic is ersatz, fake D&G, thoroughly
 destroying aesthetics. This essay is about rehabilitating D&G.
 
-[fn:87] Couple this modern mechanistic "death as malfunction" with
+[fn:88] Couple this modern mechanistic "death as malfunction" with
 atheist nihilism to arrive at today's soulless mechanical universe
 realism dumpster fire. Alas...
 
-[fn:88] For critters, predators are other bigger critters. For humans,
+[fn:89] For critters, predators are other bigger critters. For humans,
 predators are---outside of war and homicidal aggression---all
 but exclusively bacteria and viruses.
 
-[fn:89] Gillian Welch nod.
+[fn:90] Gillian Welch nod.
 
-[fn:90] Consider [[https://youtu.be/PnjFu9CPwlQ?si=FRnqDZZXh5TAcvfG][this quite tolerable goth version]] of the classic rock
+[fn:91] Consider [[https://youtu.be/PnjFu9CPwlQ?si=FRnqDZZXh5TAcvfG][this quite tolerable goth version]] of the classic rock
 song. Had this been written in Brontëan times, it would have been no
 cheap, sentimental gimmickry.
 
-[fn:91] Consider the now commonplace heart pacemaker, a device that
+[fn:92] Consider the now commonplace heart pacemaker, a device that
 literally overrides the human heart with artificial electronic
 pulses. Also, hip and knee replacements are now routine. And this, we
 are promised, is only the beginning. Some have called this
 /[[https://en.wikipedia.org/wiki/Transhumanism][transhumanism]]/.
 
-[fn:92] Ironically, both of his previous wives had likewise died from
+[fn:93] Ironically, both of his previous wives had likewise died from
 smoking-related illnesses.
 
-[fn:93] Anne Brontë's grave in Scarborough \\
+[fn:94] Anne Brontë's grave in Scarborough \\
 [[file:images/AnneBrontesGrave2.png]]
 \\
 
-[fn:94] Perhaps watch [[https://youtu.be/_yzBEP3Qyvc?si=QBkrGikYxWP7C9eN][this]] on Anne's last days in Scarborough.
+[fn:95] Perhaps watch [[https://youtu.be/_yzBEP3Qyvc?si=QBkrGikYxWP7C9eN][this]] on Anne's last days in Scarborough.
 
-[fn:95] Abiah Root (Strong), Amherst Emily's childhood friend \\
+[fn:96] Abiah Root (Strong), Amherst Emily's childhood friend \\
 [[file:images/DickinsonFriendAbiahRoot.jpg]] \\
 \\
 
-[fn:96] ...the third volume, /Fragmente/, of /Novalis: Werke, Briefe,
+[fn:97] ...the third volume, /Fragmente/, of /Novalis: Werke, Briefe,
 Dokumente/; Verlag Lambert Schneider; 1957. \\
 [[file:images/Novalis-1.jpg]] \\
 This is the only known picture of Novalis, found at the family estate,
 then later identified by Ludwig Tieck---meaning it might actually be a
 brother of Novalis...
 
-[fn:97] Coleridge and Wordsworth's /[[https://en.wikipedia.org/wiki/Lyrical_Ballads][Lyrical Ballads]]/, first edition
+[fn:98] Coleridge and Wordsworth's /[[https://en.wikipedia.org/wiki/Lyrical_Ballads][Lyrical Ballads]]/, first edition
 appearing in 1798.
 
-[fn:98] Started ca. 1797, finally published in 1800. The German
+[fn:99] Started ca. 1797, finally published in 1800. The German
 /Hymnen/ (plural of /Hymne/) means "praising songs"
 (/Lobgesang)/. Allow me the abbreviation /HttN/ from here on. Try
 [[https://www.george-macdonald.com/etexts/hymns_to_night.html][this
 George MacDonald translation]] as found in a publication from 1897.
 
-[fn:99] ...referred to as the /Jena Set/ by Andrea Wulf in her
+[fn:100] ...referred to as the /Jena Set/ by Andrea Wulf in her
 /Magnificent Rebels, The First Romantics and the Invention of the
 Self/ by Andrea Wulf; 2022; Vintage Books. More about this flawed
 account in a section below.
 
-[fn:100] See the Wikipedia explanation of [[https://en.wikipedia.org/wiki/Romanticism][Romanticism]] or [[https://en.wikipedia.org/wiki/German_Romanticism][German
+[fn:101] See the Wikipedia explanation of [[https://en.wikipedia.org/wiki/Romanticism][Romanticism]] or [[https://en.wikipedia.org/wiki/German_Romanticism][German
 Romanticism]] ... but with a grain of salt. As I repeat throughout, one
 of the main objectives of WutheringUK is to wrest Romanticism and
 especially Dark away from the ivory tower humanities "scholars."
 
-[fn:101] The German /Poesie/ is typically translated as simply
+[fn:102] The German /Poesie/ is typically translated as simply
 /poetry/; however, poetry as a concept beyond just the literary art,
 more towards the older /poesy/ perhaps.
 
-[fn:102] If you must, read [[https://plato.stanford.edu/entries/novalis/][this about Novalis]], which is as good as
+[fn:103] If you must, read [[https://plato.stanford.edu/entries/novalis/][this about Novalis]], which is as good as
 any. But as academe is wont to do, it hangs on every word uttered and
 written by a young man in his twenties feeling his way along. This
 approach may work with Bohr and Einstein, but not with a
 twenty-something poet...
 
-[fn:103] Coleridge's /The Rime of the Ancient Mariner/ is closer to Ann
+[fn:104] Coleridge's /The Rime of the Ancient Mariner/ is closer to Ann
 Radcliffe’s style of Gothic horror. Radcliffe was his contemporary,
 her biggest novels predating him by only a few years. Lots more on
 eighteenth-century English Gothic below.
 
-[fn:104] And yet /HttN/ wasn't entirely new after all. Soon will be
+[fn:105] And yet /HttN/ wasn't entirely new after all. Soon will be
 discussed similar offerings from the eighteenth century.
 
-[fn:105] Sophie von Kühn \\
+[fn:106] Sophie von Kühn \\
 [[file:images/Sophie_von_Kühn.jpg]] \\
 \\
 
-[fn:106] We'll dive into Edgar Allan Poe's very similar idealisations
+[fn:107] We'll dive into Edgar Allan Poe's very similar idealisations
 in what is possibly his most popular poem /Annabel Lee/ below.
 
-[fn:107] Coleridge: 1795 portrait by Peter Vandyke \\
+[fn:108] Coleridge: 1795 portrait by Peter Vandyke \\
 [[file:images/SamuelTaylorColeridge.jpg]] \\
 
-[fn:108] *penetralium*: (plural /penetralia/) the innermost (or most
+[fn:109] *penetralium*: (plural /penetralia/) the innermost (or most
 secret) part of a building; an inner sanctum; a sanctum sanctorum.
 
-[fn:109] *verisimilar*: having the appearance of truth.
+[fn:110] *verisimilar*: having the appearance of truth.
 
-[fn:110] Edward John Poynter's sleeping /Endymion/ visited by
+[fn:111] Edward John Poynter's sleeping /Endymion/ visited by
 moon-goddess Diana \\
 [[file:images/EndymionSleeping.jpg]] \\
 \\
 
-[fn:111] [[https://youtu.be/bASfrZYnkvI?si=JKGP2LiHgOj-h9oL][Here]] is the scene from /Bright Star/.
+[fn:112] [[https://youtu.be/bASfrZYnkvI?si=JKGP2LiHgOj-h9oL][Here]] is the scene from /Bright Star/.
 
-[fn:112] [[https://youtu.be/6Xmz-p9FYW8?si=Mh6MxaTuc8N3q8sW][Here]] is Dracula's take on just listening and enjoying...
+[fn:113] [[https://youtu.be/6Xmz-p9FYW8?si=Mh6MxaTuc8N3q8sW][Here]] is Dracula's take on just listening and enjoying...
 
-[fn:113] /The Genius of Instinct; Reclaim Mother Nature's Tools for
+[fn:114] /The Genius of Instinct; Reclaim Mother Nature's Tools for
 Enhancing Your Health, Happiness, Family, and Work/ by Hendrie
 Weisinger; 2009; Pearson Education, Inc.
 
-[fn:114] Here in woodsy Minnesota we haven't noticed a shortage of
+[fn:115] Here in woodsy Minnesota we haven't noticed a shortage of
 mosquitoes, one of bats' primary food sources.
 
-[fn:115] Extremely reclusive and prone to severe homesickness, she only
+[fn:116] Extremely reclusive and prone to severe homesickness, she only
 left Haworth, Yorkshire, for four distinct, brief periods of education
 and work---as a 6-year-old schoolgirl at Cowan Bridge School
 (approx. 6 months), as a 17-year-old pupil at Roe Head School
@@ -6411,9 +6587,9 @@ months). After returning from Brussels at age 24, Emily famously
 refused to ever leave Haworth or the surrounding Yorkshire moors again
 until her death in 1848.
 
-[fn:116] Lots more on real life versus lifestyle later.
+[fn:117] Lots more on real life versus lifestyle later.
 
-[fn:117] Sadly enough, Jane Austen was seemingly devoid, non-pursuant
+[fn:118] Sadly enough, Jane Austen was seemingly devoid, non-pursuant
 of the deeper end of the Romanticism pool. Although she once did say,
 "Pictures of perfection, as you know, make me sick and wicked."
 (Letter to her niece Fanny Knight, 23 March 1817.) Again, we know
@@ -6421,118 +6597,118 @@ nothing of any D&G she might have contemplated ... other than to note
 her /Northanger Abbey/ was meant as a good-natured parody of gothic
 horror writer Ann Radcliffe.
 
-[fn:118] One other analogy would be the stark emptiness of a distant
+[fn:119] One other analogy would be the stark emptiness of a distant
 wilderness is a match to the stark emptiness of a modern city.
 
-[fn:119] From my 1853 copy \\
+[fn:120] From my 1853 copy \\
 [[file:images/NightThoughtsBook2.jpg]] \\
 \\
 
-[fn:120]  YMMV. Personally, I like a good doom-and-gloom session, and
+[fn:121]  YMMV. Personally, I like a good doom-and-gloom session, and
 Young really delivers with /Night Thoughts/. Again, YMMV.
 
-[fn:121] ...that is, in a past age not exposed to the science of modern
+[fn:122] ...that is, in a past age not exposed to the science of modern
 public relations. See [[https://en.wikipedia.org/wiki/Edward_Bernays][this]] about Edward Bernays and the birth of
 modern advertising and public relations. TL;DR: Since Bernays, no
 "movement" in our modern times can be considered natural and organic,
 rather, the result of somebody's financed public relations campaign.
 
-[fn:122] ...but the Germans were not idle during this time, either. I
+[fn:123] ...but the Germans were not idle during this time, either. I
 should also mention Gottfried August Bürger's very popular and often
 translated into English epic poem /[[https://en.wikipedia.org/wiki/Lenore_(ballad)][Lenore]]/ from 1774.
 
-[fn:123] /Das Land der Dichter und Denker/. Intentionally absent was
+[fn:124] /Das Land der Dichter und Denker/. Intentionally absent was
 novelists. Although now novelists count as part of /die Belletristik/,
 i.e., /schöngeistige Literatur/ or aesthetic literature.
 
-[fn:124] Two terms, /novel/ (English) and /roman/ (French, German,
+[fn:125] Two terms, /novel/ (English) and /roman/ (French, German,
 etc. from the adjectival /Roman/, /Roman-like/) came to describe any
 long-form prose story-telling.
 
-[fn:125] Ironically, the /Novella/, a long short-story format with no
+[fn:126] Ironically, the /Novella/, a long short-story format with no
 chapter breaks, was better tolerated in Germany.
 
-[fn:126] One giveaway is /gothic/ in the title. Perhaps read [[https://en.wikipedia.org/wiki/Gothic_fiction][this
+[fn:127] One giveaway is /gothic/ in the title. Perhaps read [[https://en.wikipedia.org/wiki/Gothic_fiction][this
 overview]] of Gothic fiction. More about "Gothic" ahead...
 
-[fn:127] Walpole initially claimed /Otranto/ to be a medieval
+[fn:128] Walpole initially claimed /Otranto/ to be a medieval
 manuscript he had discovered and translated, when all along it had
 been his own creation.
 
-[fn:128] A model woebegone gothic novel heroine (from /El Mundo
+[fn:129] A model woebegone gothic novel heroine (from /El Mundo
 ilustrado/; 1879). \\
 [[file:images/VictorianWomanOnBeach_side.png]] \\
 \\
 
-[fn:129] Hitchcock was once asked why he thought his horror films were
+[fn:130] Hitchcock was once asked why he thought his horror films were
 so popular. He replied, "We all enjoy putting our toe in the cold
 water of fear."
 
-[fn:130] See [[https://en.wikipedia.org/wiki/Romance_(prose_fiction)][this]] sorting out.
+[fn:131] See [[https://en.wikipedia.org/wiki/Romance_(prose_fiction)][this]] sorting out.
 
-[fn:131] My former wife, a Jane Austen fan, read /Wuthering Heights/
+[fn:132] My former wife, a Jane Austen fan, read /Wuthering Heights/
 and advised me to skip it. I always trusted her literary advice and,
 thus, have never read it.
 
-[fn:132] ...although Wordsworth would later mention Barbauld and
+[fn:133] ...although Wordsworth would later mention Barbauld and
 /ASEM/ as inspirational.
 
-[fn:133] ...and as the whole theme of this essay brings, D&G is first
+[fn:134] ...and as the whole theme of this essay brings, D&G is first
 and foremost a life-shaping aesthetic.
 
-[fn:134]  The Jena Set's Friedrich Schlegel first used /romantic/ in
+[fn:135]  The Jena Set's Friedrich Schlegel first used /romantic/ in
 contrast to /classic/ to describe what they in Jena were supposedly
 starting. But it wasn't until the 1820s when the term Romanticism
 became widely known and used---evermore randomly since...
 
-[fn:135] A quote from M.H. Abrams' laborious /The Mirror and the Lamp/
+[fn:136] A quote from M.H. Abrams' laborious /The Mirror and the Lamp/
 would insist ... /even an aesthetic philosophy so abstract and
 seemingly academic as that of Kant can be shown to have modified the
 work of poets./ Really? I doubt the Brontë sisters read much Kant. But
 then Abrams never even mentions the Brontës...
 
-[fn:136] Peruse on YouTube under /The Romantics: [[https://youtu.be/oLwRXlSgiSQ?si=y4a1MQek8Ac0pkyJ][Liberty]], [[https://youtu.be/liVQ21KZfOI?si=GpsPOUfS_l6w6r8_][Nature]],
+[fn:137] Peruse on YouTube under /The Romantics: [[https://youtu.be/oLwRXlSgiSQ?si=y4a1MQek8Ac0pkyJ][Liberty]], [[https://youtu.be/liVQ21KZfOI?si=GpsPOUfS_l6w6r8_][Nature]],
 [[https://youtu.be/R6mefXs5h9o?si=c-cJk0fKTneunPZH][Eternity]]/ at your peril.
 
-[fn:137] Notably absent is *Romanticism = Dark*...
+[fn:138] Notably absent is *Romanticism = Dark*...
 
-[fn:138] From the outset, the Schlegels in Jena made Shakespeare a
+[fn:139] From the outset, the Schlegels in Jena made Shakespeare a
 principal proto-Romanticist, Ludwig Tieck and others of the Jena Set
 feverishly translating his plays into German. For me this was a clear
 sign they were on the wrong road. I will at some future date have my
 fictional character from my novel /Emily of Wolkeld/ tell you why.
 
-[fn:139] So convenient for modern experts that Jena Romanticism was
+[fn:140] So convenient for modern experts that Jena Romanticism was
 located in, for its time, free-wheeling university town, many of the
 Jena Set also lecturers and professors at the University of
 Jena. Perhaps a modern version would have been [[https://en.wikipedia.org/wiki/Black_Mountain_College][Black Mountain College]].
 
-[fn:140]  Sample perhaps [[https://www.youtube.com/watch?v=aIffazJIrLo&list=PLhP9EhPApKE_9uxkmfSIt2JJK6oKbXmd-&pp=iAQB][Isaiah Berlin's 1965 lectures on Romanticism]],
+[fn:141]  Sample perhaps [[https://www.youtube.com/watch?v=aIffazJIrLo&list=PLhP9EhPApKE_9uxkmfSIt2JJK6oKbXmd-&pp=iAQB][Isaiah Berlin's 1965 lectures on Romanticism]],
 published later in book form as /The Roots of Romanticism/.
 
-[fn:141] ...my italics...
+[fn:142] ...my italics...
 
-[fn:142] The year 1816, when the poem was written, was known as the
+[fn:143] The year 1816, when the poem was written, was known as the
 Year Without a Summer - this is because Mount Tambora had erupted in
 the Dutch East Indies the previous year, casting enough ash in to the
 atmosphere to block out the sun and cause abnormal weather across much
 of northeast America and northern Europe. This pall of darkness
 inspired Byron to write his poem.
 
-[fn:143] Contrast /Frankenstein/ with E.T.A. Hoffmann's very gothic
+[fn:144] Contrast /Frankenstein/ with E.T.A. Hoffmann's very gothic
 and sinister /[[https://en.wikipedia.org/wiki/The_Sandman_(short_story)][The Sandman]]/ appeared in 1817 dealing with an
 all-too-human mechanical automaton.
 
-[fn:144] ...due to ignorance of Jena and Novalis? Alas...
+[fn:145] ...due to ignorance of Jena and Novalis? Alas...
 
-[fn:145] ...and again there is certainly no inkling of what I spoke of
+[fn:146] ...and again there is certainly no inkling of what I spoke of
 above about the modern indoor-outdoor dichotomy.
 
-[fn:146] One observer called this modern tendency to appropriate
+[fn:147] One observer called this modern tendency to appropriate
 Eastern religion along with animist aboriginal shamanism "spiritual
 grandiosity."
 
-[fn:147] /[[https://en.wikipedia.org/wiki/Enclosure][Enclosure]]/ or especially the /[[https://en.wikipedia.org/wiki/Inclosure_act][Inclosure act]]/, as it pertains
+[fn:148] /[[https://en.wikipedia.org/wiki/Enclosure][Enclosure]]/ or especially the /[[https://en.wikipedia.org/wiki/Inclosure_act][Inclosure act]]/, as it pertains
 to Clare's own life, dealt with the transition of common land
 (/commons/) available to everyone in a community into exclusively
 private, commercial agriculture land aimed at maximizing profit for
@@ -6542,104 +6718,104 @@ for grazing and foraging. In my opinion this was the final death knell
 of the manorial monarchist system, as the mostly aristocratic
 landholders placed profit clearly ahead of their human charges.
 
-[fn:148] /[[https://en.wikipedia.org/wiki/Solastalgia][Solastalgia]]/ or "environmental grief" is what modern
+[fn:149] /[[https://en.wikipedia.org/wiki/Solastalgia][Solastalgia]]/ or "environmental grief" is what modern
 psychology calls the dysphoria brought on by environmental change to
 one's home environment while one is still living in it. Is solastalgia
 and today's definition of nostalgia related? /[[https://en.wikipedia.org/wiki/Anomie][Anomie]]/ is a personal
 feeling of alienation, rootlessness, or a lack of direction in modern
 life.
 
-[fn:149]  Drawn from the ancient Egyptian-Hellenistic myth of /Isis/
+[fn:150]  Drawn from the ancient Egyptian-Hellenistic myth of /Isis/
 (and Plutarch's account of her temple inscription, /I am all that has
 been, that is, and that will be./) Isis represents the mysterious,
 living book of nature that Novalis' apprentices and sages seek to read
 and understand.
 
-[fn:150] We'll look into Henry David Thoreau's prose-poetic
+[fn:151] We'll look into Henry David Thoreau's prose-poetic
 descriptive style of nature later. Nature for Thoreau may be
 transcendent, not because it immediately points to some distant
 realms, but because stepping into the wild allows the human to have a
 more stereoscopic view of life, to gain a sort of depth perception.
 
-[fn:151] /Immanence/ is the condition of being entirely within,
+[fn:152] /Immanence/ is the condition of being entirely within,
 inherent to, or permanently present inside something, rather than
 existing outside or above it. The word comes from the Latin
 /immanere/, meaning "to dwell in" or "remain".
 
-[fn:152] Novalis aphorisms are apropos: /A poet understands nature
+[fn:153] Novalis aphorisms are apropos: /A poet understands nature
 better than a scientific mind./ Or /Poetry heals the wounds inflicted
 by reason./ Or the Kantian /We dream of travels throughout the
 universe: is not the universe within us?/
 
-[fn:153] ...they always trot out Byron for their **Romanticism =
+[fn:154] ...they always trot out Byron for their **Romanticism =
 sensual** axiom. For me, Byron was a Romantic Era poet only by date,
 never displaying the depth vis-à-vis nature and D&G that, e.g., the
 Brontë Sisters had.
 
-[fn:154] In 1810 he published /[[https://en.wikipedia.org/wiki/Guide_to_the_Lakes][Guide to the Lakes]]/, which kicked off
+[fn:155] In 1810 he published /[[https://en.wikipedia.org/wiki/Guide_to_the_Lakes][Guide to the Lakes]]/, which kicked off
 Lake District tourism fever in earnest. Rail access began in 1846
 and 1847 facilitating mass tourism to the region.
 
-[fn:155] The Wordsworths' Dove Cottage near Grasmere, Cumbria. \\
+[fn:156] The Wordsworths' Dove Cottage near Grasmere, Cumbria. \\
 [[file:images/DoveCottage.jpg]] \\
 \\
 
-[fn:156] ...named in 1843.
+[fn:157] ...named in 1843.
 
-[fn:157] /[[https://en.wikipedia.org/wiki/Homo_homini_lupus][Man is a wolf to man]]/.
+[fn:158] /[[https://en.wikipedia.org/wiki/Homo_homini_lupus][Man is a wolf to man]]/.
 
-[fn:158] Some might call Marx's [[https://en.wikipedia.org/wiki/The_Condition_of_the_Working_Class_in_England][The Condition of the Working Class in
+[fn:159] Some might call Marx's [[https://en.wikipedia.org/wiki/The_Condition_of_the_Working_Class_in_England][The Condition of the Working Class in
 England]] published in 1845 the beginning of Marxism.
 
-[fn:159] [[https://en.wikipedia.org/wiki/German_mediatisation][German mediatisation]] brought on by Napoleonic conquest of the
+[fn:160] [[https://en.wikipedia.org/wiki/German_mediatisation][German mediatisation]] brought on by Napoleonic conquest of the
 so-called Germanic /Holy Roman Empire/ reduced, secularlised, and
 consolidated the German states from 300 down to 39.
 
-[fn:160] Friedrich's enigmatic /Der Chasseur im Walde/, 1814 \\
+[fn:161] Friedrich's enigmatic /Der Chasseur im Walde/, 1814 \\
 [[file:images/FriedrichLostFrenchSoldier.png]] \\
 \\
 
-[fn:161] More just below...
+[fn:162] More just below...
 
-[fn:162] Again, the Romantic Era is typically fenced between the years
+[fn:163] Again, the Romantic Era is typically fenced between the years
 1800 and 1850.
 
-[fn:163] ...e.g., the Brontës were pastor's daughters in rural West
+[fn:164] ...e.g., the Brontës were pastor's daughters in rural West
 Yorkshire with little exposure to (taint from?) the cultural and
 literary buzz of the cities.
 
-[fn:164] Again, today we have the concept of left-brain, right-brain,
+[fn:165] Again, today we have the concept of left-brain, right-brain,
 as often enough nothing else can describe this split-personality
 confusion. The best ideas about left-right brain are those of Iain
 McGilchrist. Try [[https://www.youtube.com/watch?v=hK7XG3t2nFg&list=PLqBHk3itxyPDKFnwj8-SmlwHra64cCrky&pp=iAQB][these]].
 
-[fn:165] [[https://engines.egr.uh.edu/english-romanticism/what-romanticism][This]] will save you some googling. Again, note especially the
+[fn:166] [[https://engines.egr.uh.edu/english-romanticism/what-romanticism][This]] will save you some googling. Again, note especially the
 tortured, left-brained origin of the term /romantic/.
 
-[fn:166] For what it's worth, German Romanticism can be broken down
+[fn:167] For what it's worth, German Romanticism can be broken down
 into Jena, Heidelberg, then Berlin Romanticism based largely on the
 principal artists.
 
-[fn:167] Again, Goethe would criticise Romanticism harshly, but
+[fn:168] Again, Goethe would criticise Romanticism harshly, but
 attempted to bridge proto-Romanticm /Sturm und Drang/ with his new
 classicism.
 
-[fn:168] Daguerreotype of Poe 1849 \\
+[fn:169] Daguerreotype of Poe 1849 \\
 [[file:images/Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg]]
 
-[fn:169] Child Wolfgang and sister Maria Anna \\
+[fn:170] Child Wolfgang and sister Maria Anna \\
 [[file:images/Wolfgang_amadeus_mozart_1756_j_hi.jpg]] \\
 \\
 
-[fn:170] Academe is also wont to play around with Freud's [[https://en.wikipedia.org/wiki/Death_drive][death drive]]
+[fn:171] Academe is also wont to play around with Freud's [[https://en.wikipedia.org/wiki/Death_drive][death drive]]
 (/Todestrieb/), another red herring completely antithetical to
 everything I'm about here with WutheringUK. If anyone didn't get
 feelings and poetisation as my principals saw it, that would be
 Sigmund Freud.
 
-[fn:171] ...a blessing perhaps?
+[fn:172] ...a blessing perhaps?
 
-[fn:172] Let me finally mention here that the word /wuthering/ is
+[fn:173] Let me finally mention here that the word /wuthering/ is
 "Northern" dialect for the wind blowing; from late Middle English
 /whither/, /wuther/ "rush, make a rushing sound", probably of
 Scandinavian origin; or /whithering/ comes from the Old Norse and
@@ -6647,18 +6823,18 @@ means roaring like the wind on a stormy day. This is the sort of
 /wuthering/ I'm using in my title /WutheringUK/, i.e., I'm not
 referencing the book.
 
-[fn:173] /Gestalt/ in the sense of form, pattern,
+[fn:174] /Gestalt/ in the sense of form, pattern,
 configuration. Perhaps as well legends are comprised of /atoms/ of
 legend stuff, etc. More on "legend receptor sites" later.
 
-[fn:174] Case in point is Goethe's /The Sorrows of Young Werther/
+[fn:175] Case in point is Goethe's /The Sorrows of Young Werther/
 (first print 1774) which supposedly unleashed a wave of suicides of
 young men who identified all too closely with the story's male
 protagonist who commits suicide after losing at love.
 
-[fn:175] ...forcefully, poking me in the chest with his finger!
+[fn:176] ...forcefully, poking me in the chest with his finger!
 
-[fn:176] Compare perhaps with the [[https://en.wikipedia.org/wiki/Mircea_Eliade#Philosophy][Mircea Eliade]] "terror of history"
+[fn:177] Compare perhaps with the [[https://en.wikipedia.org/wiki/Mircea_Eliade#Philosophy][Mircea Eliade]] "terror of history"
 concept where, literally, the linear progression of time and history
 is meaningless when compared to the mythical sacred times of
 origin. In effect, mundane life is meaningless, thus, its accumulation
@@ -6666,134 +6842,141 @@ of "events" are also meaningless, even oppressive destructive for
 those still trapped in linear time and a strictly mundane
 interpretation of life and reality.
 
-[fn:177] An Emily Brontë Gondol poem \\
+[fn:178] An Emily Brontë Gondol poem \\
 [[file:images/EBGondalPoem1844.png]] \\
 \\
 
-[fn:178] Imagine reading Tolkien's /Lord of the Rings/ poems without
+[fn:179] Imagine reading Tolkien's /Lord of the Rings/ poems without
 any knowledge of his Middle Earth or the /Lord of the Rings/ story...
 
-[fn:179] Enjoy [[https://youtu.be/wjxZ-VbUihI?si=ei3UwASvoRQgbVW0][this Unthanks Sisters version]].
+[fn:180] Enjoy [[https://youtu.be/wjxZ-VbUihI?si=ei3UwASvoRQgbVW0][this Unthanks Sisters version]].
 
-[fn:180] ...as per her poem /Plead for me/
+[fn:181] ...as per her poem /Plead for me/
 
-[fn:181] Baroness Annette von Droste-Hülshoff \\
+[fn:182] Baroness Annette von Droste-Hülshoff \\
 [[file:images/Annette-von-droste.jpg]] \\
 \\
 
-[fn:182] Gerhard Wedepohl's illustration for /Der Knabe im Moor/ \\
+[fn:183] Gerhard Wedepohl's illustration for /Der Knabe im Moor/ \\
 [[file:images/Knabe_im_Moor.jpg]] \\
 \\
 
-[fn:183] Sometimes I can't help but feel America is just a land of
+[fn:184] Sometimes I can't help but feel America is just a land of
 lost peasants who have failed at rising above peasant ignorance and
 can't figure out where to go other than into evermore materialism,
 i.e., the exercise of peasant hoarding...
 
-[fn:184] ...reading into Biblical scripture what one subjectively
+[fn:185] ...reading into Biblical scripture what one subjectively
 wants to believe, as opposed to /exegesis/, which purportedly is
 exactly what the original author meant.
 
-[fn:185] The well-known German liqueur /[[https://en.wikipedia.org/wiki/J%C3%A4germeister#Label][Jägermeister]]/ features a stag
+[fn:186] The well-known German liqueur /[[https://en.wikipedia.org/wiki/J%C3%A4germeister#Label][Jägermeister]]/ features a stag
 with a glowing crucifix between its antlers, which originated from an
 apparition seen by [[https://en.wikipedia.org/wiki/Hubertus][Saint Hubertus]]. \\
 [[file:images/St.Hubert_Ottawa_St.Patrick_RC_Basilica.jpg]] \\
 \\
 
-[fn:186] ...based on her unflattering portrayal of St John Rivers'
+[fn:187] ...based on her unflattering portrayal of St John Rivers'
 drive to be a missionary in India in /Jane Eyre/.
 
-[fn:187] I can see the Reverend Patrick coming away from a theological
+[fn:188] I can see the Reverend Patrick coming away from a theological
 discussion with his braincase daughters theatrically shaking his head,
 muttering, "Oh, my daughters!" to hearty laughter.
 
-[fn:188] And yet [[https://youtu.be/2qCmtUhiKcA?si=12R2dDiYdqwRZ-GG][this version]] might very well have cringed out all
+[fn:189] And yet [[https://youtu.be/2qCmtUhiKcA?si=12R2dDiYdqwRZ-GG][this version]] might very well have cringed out all
 three of the Christian minimalist B-Sisters...
 
-[fn:189] Oddly enough, the Brontës are completely left out of many key
+[fn:190] Oddly enough, the Brontës are completely left out of many key
 academic analyses of Romanticism. For example, Abrams' /The Mirror and
 the Lamp/, Beach's /The Concept of Nature in Nineteenth-Century
 English Poetry/, and Berlin's /The Roots of Romanticism/ make no
 mention of them!
 
-[fn:190] Millais' /The Blind Girl (1854-56)/ \\
+[fn:191] Millais' /The Blind Girl (1854-56)/ \\
 [[file:images/MillaisTheBlindGirl1854-56.jpg]] \\
 \\
 
-[fn:191] Alethea, by Julia Margaret Cameron (1872) \\
+[fn:192] Alethea, by Julia Margaret Cameron (1872) \\
 [[file:images/Alethea,_by_Julia_Margaret_Cameron.jpg]] \\
 \\
 
-[fn:192] *Nostalgia*, from Latin, literally means /[[https://en.wikipedia.org/wiki/Homesickness][homesickness]]/ and
+[fn:193] *Nostalgia*, from Latin, literally means /[[https://en.wikipedia.org/wiki/Homesickness][homesickness]]/ and
 was an acknowledged medical condition in the 1800s.
 
-[fn:193] Elizabeth Eleanor Siddall, ca. 1860; the original "super model"
+[fn:194] Elizabeth Eleanor Siddall, ca. 1860; the original "super model"
 for the  Pre-Raphaelite painters. \\
 [[file:images/Siddal-photo.jpg]] \\
 \\
 
-[fn:194] Luke 12:48: /For unto whomsoever much is given, of him shall
+[fn:195] Luke 12:48: /For unto whomsoever much is given, of him shall
 be much required: and to whom men have committed much, of him they
 will ask the more./
 
-[fn:195] Depiction of Rimbach some six hundred years prior. Note the
+[fn:196] Depiction of Rimbach some six hundred years prior. Note the
 red star just below the castle, my digs. \\
 [[file:images/lichteneck_ap2.jpg]] \\
 \\
 
-[fn:196] ...but aren't all fairy tales in suspended animation "until
+[fn:197] ...but aren't all fairy tales in suspended animation "until
 further notice," e.g., Merlin supposedly biding his time in some pit
 or inside a hawthorn tree?
 
-[fn:197] Really though, calling her /Lake/ Superior is like calling
+[fn:198] Really though, calling her /Lake/ Superior is like calling
 Einstein a high school graduate.
 
-[fn:198] Wetsuits de rigueur. Even in summer a dunk in her longer than
+[fn:199] Wetsuits de rigueur. Even in summer a dunk in her longer than
 ten minutes can lead to hypothermia ... at least on the North
 Coast.
 
-[fn:199] ...or if they're here they're hiding very well.
+[fn:200] ...or if they're here they're hiding very well.
 
-[fn:200] Our little cemetery looks nothing like the Cimetière du
+[fn:201] Our little cemetery looks nothing like the Cimetière du
 Père-Lachaise, Paris, France \\
 [[file:images/Pere_Lachaise_Chemin_Errazu.jpg]] \\
 \\
 
-[fn:201] American Wordworthian derivative?
+[fn:202] American Wordworthian derivative?
 [[file:images/Henry_David_Thoreau.jpg]] \\
 \\
 You might as well see [[https://youtu.be/nd6CD1X1rvw?si=9S4N1kvs9LnszFM_][this twisted depiction]] of Thoreau before we
 proceed...
 
-[fn:202] My Cook County, Minnesota, alone accounts for 1.2 million
+[fn:203] My Cook County, Minnesota, alone accounts for 1.2 million
 visitors per year, most of whom wander around gazing into their
 devices as much as at the sights." \\
 [[file:images/NewYorkerCover03-02-2015.png]] \\
 \\
 
-[fn:203] Allow this simple definition of /porn/: Illusion coupled with
+[fn:204] Allow this simple definition of /porn/: Illusion coupled with
 big dopamine spikes. Just below we'll tackle the hormone dopamine.
 
-[fn:204] Perhaps read the synopsis given by the Wikipedia article.
+[fn:205] Perhaps read the synopsis given by the Wikipedia article.
 
-[fn:205] Buddhism speaks volumes about freeing oneself from desires as
+[fn:206] Buddhism speaks volumes about freeing oneself from desires as
 the way to alleviating suffering.
 
-[fn:206] The Great Lakes tourist scene has always been a grittier,
+[fn:207] The Great Lakes tourist scene has always been a grittier,
 more working-class world than other tourist Meccas.
 
-[fn:207] A flip of the James Bond martini quip?
+[fn:208] A flip of the James Bond martini quip?
 
-[fn:208] ...mad, bad, and dangerous to know Lord Byron from his
+[fn:209] ...mad, bad, and dangerous to know Lord Byron from his
 /Childe Harold's Pilgrimage/.
 
-[fn:209] /...But could the day seem dark to me because the night was
+[fn:210] /...But could the day seem dark to me because the night was
 fair?/ asked Haworth Emily.
 
-[fn:210] Quick preliminary, much more later: The term Romanticism
+[fn:213] What ever happened to the human as "partakers of the divine
+nature?"
+
+[fn:212] Quick preliminary, much more later: The term Romanticism
 followed a twisted path beginning with the Latin /romant/, or, "in the
 Roman manner", thus, not at all our current use of the word as a
 synonym of lovey-dovey stuff. In general, bundling what I'm trying to
 get at as /Romanticism/ is fraught to say the least. Academe wants to
 grip butterflies, but when they open their hands there is only
 goo. Lots more on this problem as we go...
+
+[fn:211] In /[[https://www.kingjamesbibleonline.org/2-Chronicles-35-3/][2 Chronicles 35:3]]/, King Josiah addresses the Levites who
+were "holy unto the Lord". Similar wording appears around firstborn
+children (such as Numbers 8:17), vows, and dedicated offerings.
