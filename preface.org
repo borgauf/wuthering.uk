@@ -5648,6 +5648,9 @@ the past, thereby comparing them to what I see here...
 
 **** Thoreau and Walden Pond
 
+There is poetizing effect just from our nostalgic reception of the
+"flowery" language employed in Thoreau's pre-Civil War world.
+
 #+begin_quote
 The sad memory of departed friends is soon incrusted over with sublime
 and pleasing thoughts, as their monuments are overgrown with
@@ -5662,31 +5665,36 @@ pausing, immediately all mortifies and decays; but seen as
 progressing, she is beautiful.
 #+end_quote
 
-There is a poetizing just from our nostalgic reception of the
-"flowery" language employed in Thoreau's pre-Civil War world. This
-particular passage is from /[[https://en.wikisource.org/wiki/Early_Spring_in_Massachusetts_(1881)][Early Spring in Massachusetts]]/, the March
-13, 1841 entry. It would seem to touch on my nature ubiquitous theory,
-of the struggle between growth and decay, nature's division into birth
-and growth versus decay and death. But as I contend, nature is both
-full of naturally-occurring D&G, which then elicits D&G aesthetics we
-work into the arts..
+This particular passage is from his journal /[[https://en.wikisource.org/wiki/Early_Spring_in_Massachusetts_(1881)][Early Spring in
+Massachusetts]]/, the March 13, 1841 entry. It would seem to touch on my
+nature ubiquitous theory, on the struggle between growth and decay,
+nature's division into, on the one side birth and growth, and on the
+other side decay and death. But as I contend, nature is both full of
+naturally-occurring D&G, which then elicits D&G aesthetics which we
+work into our art, music, literature, and architecture. Thoreau never
+grasped any sort of D&G---not the gothic of Walpole or Radcliffe, not
+the Night School of Barbauld, Wordsworth, or the Brontë
+Sisters. Simply put, Thoreau never attempted to reconcile nature with
+human civilization.
 
 A particular North Shore social-psychological phenomenon is the large
 numbers of people who relocate here from the sprawling Midwestern
 urban city-states, e.g., Chicago and especially the Twin Cities,
 ostensibly to /reinvent/ themselves, especially as some latter-day
-version of a Henry David Thoreau[fn:202], roughly in tune with what he
-said in his memoir /[[https://en.wikipedia.org/wiki/Walden][Walden or, Life in the Woods]]/
+version of a Henry David Thoreau[fn:202], wanting some form of what he
+described in his memoir /[[https://en.wikipedia.org/wiki/Walden][Walden or, Life in the Woods]]/. But in my past
+two decades here on the edge of the expansive northeastern Minnesota
+wilderness I have yet to encounter anyone succeeding. Alas.
 
-Let me start with a contrast between Thoreau and the example of Zilpah
-White (c. 1738–1820), a formerly enslaved woman who lived
-independently for over forty years in a one-room cabin in Walden Woods
-near Concord, Massachusetts. Left on her own after being freed
-ca. 1774, she squatted on public road space near Walden Road,
-surviving in the woods for decades despite facing poverty, infertile
-sandy soil, racist harassment, and surviving an arson attack on her
-home. She earned a living by spinning flax into linen and working as a
-spinner and basketmaker. Here, from /Walden/
+Let me draw a very telling contrast between Thoreau and the "back to
+the land" example of Zilpah White (c. 1738–1820), a formerly enslaved
+woman who lived independently for over forty years in a one-room cabin
+in Walden Woods outside Concord, Massachusetts. Left on her own after
+being freed ca. 1774, she squatted on public road space near Walden
+Road, surviving in the woods for decades despite facing poverty,
+infertile sandy soil, xenophobia, even surviving an arson attack on
+her home. She earned a living by spinning flax into linen and working
+as a spinner and basketmaker. Thoreau notes in /Walden/
 
 #+begin_quote
 Here, by the very corner of my field, still nearer to town, Zilpha, a
@@ -5701,11 +5709,114 @@ noon he heard her muttering to herself over her gurgling pot, “Ye are
 all bones, bones!” I have seen bricks amid the oak copse there.
 #+end_quote
 
-This appears almost at the end of /Walden/ as the fourteenth chapter,
-although it offers a glimpse of a life wholly bat-like, apparently
-bereft of any nature aesthetics or philosophising. 
+This appears almost at the very end of /Walden/ as the fourteenth
+chapter, offering a glimpse of a life all but bat-like, apparently
+bereft of any nature aesthetics or philosophising. And so we are
+confronted with the stark contrast of one back-to-lander just
+surviving versus another who is an educated and highly intellectual
+idealist. Zilpha is like a fish that knows nothing of its water
+medium, and Thoreau who is compelled to raise awareness of water. In
+addition, the former greatly suffered from and no doubt rued
+isolation, while the latter spent a great amount of his life solitary
+for idealistic grounds. In a 1852 journal entry Thoreau noted he and
+Emerson were drifting apart because Emerson operated too much in the
+realm of abstract intellect, whereas Thoreau wanted visceral, physical
+contact with the earth. Later Thoreau insists in a 1853 journal entry
+that "I am a mystic, a transcendentalist, and a natural philosopher to
+boot." And yet the "natural philosopher"[fn:203] role seemed to never
+be reconciled with any overtly mystical understanding of
+nature---other than his "radical attention as a form of devotion" we
+saw earlier with Mary Oliver.
 
+Another aspect we should probably clear up is how we no doubt mistake
+his writing for poetic flourish. We might call this **anachronistic
+romanticization** or **nostalgic archaism** where we modern readers
+mistake everyday historical phrasing for intentional poetic
+flourish. Thoreau wrote in the mid-nineteenth century, mainly the
+1840s and 1850s and his formal, classical education often enough gives
+his prose an older, elevated cadence. Perhaps reread the first quote
+with this new insight. In reading Thoreau are we guilty of any of the
+following?
 
+- **Nostalgic fallacy (or Golden Age fallacy)**: Projecting a
+  romanticized, overly poetic quality onto the past simply because it
+  is distant and unfamiliar to us today.
+- **False or perceived archaism**: Perceiving standard,
+  conversational, or scientific prose from a past era as deliberately
+  ornate or "literary" simply because its vocabulary and syntax have
+  fallen out of modern daily use.
+- **Presentism**: Judging or interpreting historical texts purely
+  through modern sensibilities—in this case, confusing 19th-century
+  diction with modern "flowery" poetry.
+- **Patina effect (metaphorical)**: Treating the natural aging of
+  language like an antique's patina, valuing the surface charm of the
+  old words rather than the literal, often blunt or observational
+  meaning Thoreau actually intended.
+- **Aestheticization of the archaic**: Turning purely functional or
+  plain historical speech into an aesthetic, poetic experience solely
+  due to the passage of time.
+
+All of this goes toward the issue of how English has been simplified,
+stripped down, /de-poetized/. We all know how incredibly complex, if
+not stilted Shakespeare seems to us; however, eighteenth-century
+writers like Samuel Johnson or Henry Fielding often modeled English
+sentences on Latin syntax and formal oratory, favoring balanced
+clauses, Latinate vocabulary, and layered modifiers. Here is a single
+paragraph from Nathaniel Hawthorne's /The House of the Seven Gables/
+describing the /Pyncheon Garden/[fn:204]
+
+#+begin_quote
+When the bean-vines began to flower on the poles, there was one
+particular variety which bore a vivid scarlet blossom. The
+daguerreotypist had found these beans in a garret, over one of the
+seven gables, treasured up in an old chest of drawers, by some
+horticultural Pyncheon of days gone by, who, doubtless, meant to sow
+them the next summer, but was himself first sown in Death's
+garden-ground. By way of testing whether there was still a living germ
+in such ancient seeds, Holgrave had planted some of them; and the
+result of his experiment was a splendid row of bean-vines, clambering,
+early, to the full height of the poles, and arraying them, from top to
+bottom, in a spiral profusion of red blossoms. And, ever since the
+unfolding of the first bud, a multitude of humming-birds had been
+attracted thither. At times, it seemed as if for every one of the
+hundred blossoms there was one of these tiniest fowls of the air; a
+thumb's bigness of burnished plumage, hovering and vibrating about the
+bean-poles. It was with indescribable interest, and even more than
+childish delight, that Clifford watched the humming-birds. He used to
+thrust his head softly out of the arbor, to see them the better; all
+the while, too, motioning Phœbe to be quiet, and snatching glimpses of
+the smile upon her face, so as to heap his enjoyment up the higher
+with her sympathy. He had not merely grown young;—he was a child
+again.
+#+end_quote
+
+Now, contrast with Hemingway from /In Our Time/
+
+#+begin_quote
+They shot the six cabinet ministers at half-past six in the morning
+against the wall of the hospital. There were pools of water in the
+courtyard. There were wet dead leaves on the paving of the
+courtyard. It rained hard.
+#+end_quote
+
+[what happens next?]
+
+In just four sentences Hemingway gives political murder of untold
+scope and consequence one sentence; the state of the courtyard two
+sentences; the weather the final sentence. And in that last sentence,
+/It rained hard/, he intentionally disregards the reader's emotional
+momentum, deliberately ignoring the spectacle of bodies lying lifeless
+in this wet, early-morning courtyard, presumably the blood of their
+wounds quickly diluted and washed away. Indeed. All but abnormal
+dissociation are these observations of a courtyard and the weather
+alongside of the execution. Hawthorne also describes an "outdoor
+scene;" however, with rich, nature-pastoral prose-poetry, while
+keeping the Pyncheon family's fateful history in the mix.
+
+I bring all this up to rescue poetizing in general. Hemingway will not
+poetize, shrinking his writing down to almost the jotting of fragments
+on the back of an envelope. Hemingway's "tough guys do this, think
+that" shtick needs calling out. 
 
 
 
@@ -5736,7 +5847,7 @@ with Americana faux country-western Appalachian theme music playing
 But then what are we supposed to be doing up here? Legions of tourists
 spend their vacation time and money here. If I'm getting, pursuing D&G
 vibes, I won't pretend to know what they are getting out of this
-place.[fn:203] And as I'm saying, many decide to be here permanently,
+place.[fn:205] And as I'm saying, many decide to be here permanently,
 thus, begin their North Shore lives of expectation---that their
 childhood memories of singing Kumbaya around the campfire and the
 general vacation magic will, /must/ become 24/7/365.
@@ -5786,7 +5897,7 @@ interaction with any "real" reality.
 #+end_quote
 
 A one-word definition of hyperreality has often simply been
-/porn/.[fn:204] And so I wonder what are these idealist, progressive
+/porn/.[fn:206] And so I wonder what are these idealist, progressive
 college-gradders hoping to experience with their brief, voyeuristic
 proximity to traditional, human-powered boats? But then what would the
 offending hooligan from his world of NASCAR, "contemporary" country
@@ -5798,7 +5909,7 @@ this is the North Shore resort town theatre I experience daily.
 
 **** Follow the dopamine
 
-In Hamsun's /[[https://en.wikipedia.org/wiki/Growth_of_the_Soil][Growth of the Soil]]/[fn:205] (Norwegian: /Markens Grøde/),
+In Hamsun's /[[https://en.wikipedia.org/wiki/Growth_of_the_Soil][Growth of the Soil]]/[fn:207] (Norwegian: /Markens Grøde/),
 set in frontier Norway during the second half of the nineteenth
 century, Gustaf the mine worker shows up periodically at Isak's remote
 farm, Sellanraa, with a harmonica and often plays and entertains. The
@@ -5872,7 +5983,7 @@ adaptation/, i.e., the brain’s notorious tendency to normalize high
 levels of stimulation, thereby, throwing us after more stimulation.
 
 Is it any wonder that monks and nuns across the centuries, of all
-religions have prescribed lives of extreme [[https://en.wikipedia.org/wiki/Asceticism][asceticism]] and self-denial?[fn:206]
+religions have prescribed lives of extreme [[https://en.wikipedia.org/wiki/Asceticism][asceticism]] and self-denial?[fn:208]
 Somehow we have always known that dopamine and its management have
 far-reaching social-psychological consequences. Dopamine in this light
 seems like a slippery slope---engage with it and immediately find
@@ -5934,9 +6045,9 @@ dazzling striking amazing. This is a lower-key for sure. Wealthy
 people are here; but this is certainly not the ostentatious, celebrity
 scene like, e.g., Jackson Hole, Wyoming, nor dynastic "old money"
 like, e.g., Newport, Rhode Island. No, we're not in that
-league.[fn:207] A memorable advertisement poster for Arrowhead tourism
+league.[fn:209] A memorable advertisement poster for Arrowhead tourism
 showed a twilit Boundary Waters wilderness lake with the tagline
-"Stirred not shaken."[fn:208] I'm sure some have their own sort of
+"Stirred not shaken."[fn:210] I'm sure some have their own sort of
 Dark Muse moments, but then lack the cultural background to process
 (embellish?) and formally identify them as such. For example, our
 so-called northern lights, the aurora borealis, give pause, are
@@ -6015,7 +6126,7 @@ But only spirit wandering wide
 Through infinite immensity.
 #+end_verse
 
-And here's something similar from [[https://en.wikipedia.org/wiki/Lord_Byron][Byron]][fn:209]
+And here's something similar from [[https://en.wikipedia.org/wiki/Lord_Byron][Byron]][fn:211]
 
 #+begin_verse
 I live not in myself, but I become				
@@ -6051,7 +6162,7 @@ In closing, I doubt Grand Marais will ever be my sepulchre by the
 sea. I may eventually move on to where the cemeteries are bigger, the
 buildings older, the people more openly darkly-inclined. Or just find,
 wherever they may be, a niche amongst those who acknowledge there can
-be a darkness in the day and a lightness arriving at twilight.[fn:210]
+be a darkness in the day and a lightness arriving at twilight.[fn:212]
 But here is so much of Nature if I will keep after her. And in so
 chasing Nature, I in my own modern-era way embrace the "dark half" as
 well---deterioration and Death.
@@ -6941,35 +7052,40 @@ Père-Lachaise, Paris, France \\
 You might as well see [[https://youtu.be/nd6CD1X1rvw?si=9S4N1kvs9LnszFM_][this twisted depiction]] of Thoreau before we
 proceed...
 
-[fn:203] My Cook County, Minnesota, alone accounts for 1.2 million
+[fn:203] ...their term for scientist.
+
+[fn:204] /Pyncheon Garden/ refers to the overgrown, ancestral backyard
+attached to the Pyncheon family home in Salem, Massachusetts.
+
+[fn:205] My Cook County, Minnesota, alone accounts for 1.2 million
 visitors per year, most of whom wander around gazing into their
 devices as much as at the sights." \\
 [[file:images/NewYorkerCover03-02-2015.png]] \\
 \\
 
-[fn:204] Allow this simple definition of /porn/: Illusion coupled with
+[fn:206] Allow this simple definition of /porn/: Illusion coupled with
 big dopamine spikes. Just below we'll tackle the hormone dopamine.
 
-[fn:205] Perhaps read the synopsis given by the Wikipedia article.
+[fn:207] Perhaps read the synopsis given by the Wikipedia article.
 
-[fn:206] Buddhism speaks volumes about freeing oneself from desires as
+[fn:208] Buddhism speaks volumes about freeing oneself from desires as
 the way to alleviating suffering.
 
-[fn:207] The Great Lakes tourist scene has always been a grittier,
+[fn:209] The Great Lakes tourist scene has always been a grittier,
 more working-class world than other tourist Meccas.
 
-[fn:208] A flip of the James Bond martini quip?
+[fn:210] A flip of the James Bond martini quip?
 
-[fn:209] ...mad, bad, and dangerous to know Lord Byron from his
+[fn:211] ...mad, bad, and dangerous to know Lord Byron from his
 /Childe Harold's Pilgrimage/.
 
-[fn:210] /...But could the day seem dark to me because the night was
+[fn:212] /...But could the day seem dark to me because the night was
 fair?/ asked Haworth Emily.
 
-[fn:213] What ever happened to the human as "partakers of the divine
+[fn:215] What ever happened to the human as "partakers of the divine
 nature?"
 
-[fn:212] Quick preliminary, much more later: The term Romanticism
+[fn:214] Quick preliminary, much more later: The term Romanticism
 followed a twisted path beginning with the Latin /romant/, or, "in the
 Roman manner", thus, not at all our current use of the word as a
 synonym of lovey-dovey stuff. In general, bundling what I'm trying to
@@ -6977,6 +7093,6 @@ get at as /Romanticism/ is fraught to say the least. Academe wants to
 grip butterflies, but when they open their hands there is only
 goo. Lots more on this problem as we go...
 
-[fn:211] In /[[https://www.kingjamesbibleonline.org/2-Chronicles-35-3/][2 Chronicles 35:3]]/, King Josiah addresses the Levites who
+[fn:213] In /[[https://www.kingjamesbibleonline.org/2-Chronicles-35-3/][2 Chronicles 35:3]]/, King Josiah addresses the Levites who
 were "holy unto the Lord". Similar wording appears around firstborn
 children (such as Numbers 8:17), vows, and dedicated offerings.
